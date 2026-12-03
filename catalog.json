@@ -3,10 +3,10 @@
     "id": "uop_catalog",
     "title": "Upper Ocean Processes (UOP) Data Catalog",
     "description": "Catalog of UOP projects and datasets, built from the metadata inside the processed NetCDF files.",
-    "generated_utc": "2026-11-18T21:15:08Z",
+    "generated_utc": "2026-12-03T22:19:29Z",
     "schema_version": "2.0.0",
-    "n_projects": 4,
-    "n_datasets": 24
+    "n_projects": 9,
+    "n_datasets": 50
   },
   "projects": [
     {
@@ -65,7 +65,7 @@
             "OCEANOGRAPHY: GENERAL > Marine meteorology",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Eastern North Pacific, about 500 km from the coast of Vancouver Island, British Columbia",
           "time_start": "1991-11-01T00:07:30Z",
           "time_end": "1992-01-07T08:07:30Z",
@@ -179,13 +179,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-16T17:49:21Z",
+          "record_updated": "2026-11-23T20:26:00Z",
           "file": {
             "name": "asrex91met.nc",
             "relative_path": "processed_uop_netcdfs/ASREX91/netCDF/asrex91met.nc",
             "format": "NetCDF",
             "size_bytes": 334074,
-            "sha256": "72ebfc321376ebfbc425a49122d0c41f97dbb15e9892801af88ba26dc2354873"
+            "sha256": "f88975fcdafa88a43f09b417ffbb751f08873c549fb8bf92e47b893162084f00"
           },
           "links": []
         },
@@ -287,13 +287,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Eastern North Pacific, about 500 km from the coast of Vancouver Island, British Columbia",
           "time_start": "1991-11-01T00:00:56Z",
           "time_end": "1992-01-07T08:00:56Z",
           "granularity": {
-            "temporal_resolution": "1 minute",
-            "temporal_resolution_iso": "PT1M",
+            "temporal_resolution": "PT112.5S",
+            "temporal_resolution_iso": "PT112.5S",
             "n_samples": 51713,
             "time_coverage_duration": "P67D"
           },
@@ -355,13 +355,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T19:06:24Z",
+          "record_updated": "2026-11-23T20:41:14Z",
           "file": {
             "name": "asrex91vel.nc",
             "relative_path": "processed_uop_netcdfs/ASREX91/netCDF/asrex91vel.nc",
             "format": "NetCDF",
-            "size_bytes": 2099407,
-            "sha256": "537ab4c61bd34b8762dabc3da8a9a06d3b773af290d84267f8fd7f5ae60f59a8"
+            "size_bytes": 2097099,
+            "sha256": "dfb44f03389416000b75292cf199fa2bbc183ba981c0911849cb2e116dc5f6a5"
           },
           "links": []
         }
@@ -425,7 +425,7 @@
             "OCEANOGRAPHY: GENERAL > Marine meteorology",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Western North Atlantic, roughly half way between Bermuda and Cape Hatteras, North Carolina",
           "time_start": "1993-12-15T00:18:45Z",
           "time_end": "1994-03-24T11:26:15Z",
@@ -539,13 +539,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-16T17:49:33Z",
+          "record_updated": "2026-11-23T20:25:43Z",
           "file": {
             "name": "asrex93met.nc",
             "relative_path": "processed_uop_netcdfs/ASREX93/netCDF/asrex93met.nc",
             "format": "NetCDF",
             "size_bytes": 890366,
-            "sha256": "97420aa209f2c9895dc66623627ea28bb9cfce1617fa878e50c5e7ec727f6463"
+            "sha256": "a2223031773ab1c7e3dc9b020fbc452703fdb3dddf64dfb19cccffbe6f5353c3"
           },
           "links": []
         },
@@ -564,8 +564,8 @@
           "time_start": "1993-12-15T23:45:01Z",
           "time_end": "1994-03-12T23:37:31Z",
           "granularity": {
-            "temporal_resolution": "PT449S",
-            "temporal_resolution_iso": "PT449S",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 16704,
             "time_coverage_duration": "P86D"
           },
@@ -636,13 +636,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-04T21:54:27Z",
+          "record_updated": "2026-11-23T19:16:32Z",
           "file": {
             "name": "asrex93temp.nc",
             "relative_path": "processed_uop_netcdfs/ASREX93/netCDF/asrex93temp.nc",
             "format": "NetCDF",
-            "size_bytes": 1497767,
-            "sha256": "ff9b11d04c31ced2de264a0ad9a2bc94cfb26b73c5c0c03f1aa7244a11a09057"
+            "size_bytes": 1495757,
+            "sha256": "ce816fd9e461fea46c7a2f2016af25e582b15a0232d5ea28690fe4396937eea4"
           },
           "links": []
         },
@@ -656,13 +656,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Western North Atlantic, roughly half way between Bermuda and Cape Hatteras, North Carolina",
           "time_start": "1993-12-16T11:59:00Z",
           "time_end": "1994-03-12T19:59:00Z",
           "granularity": {
             "temporal_resolution": "2 minutes",
-            "temporal_resolution_iso": "PT2M",
+            "temporal_resolution_iso": "PT120S",
             "n_samples": 62161,
             "time_coverage_duration": "P86D"
           },
@@ -728,13 +728,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T19:06:36Z",
+          "record_updated": "2026-11-23T20:34:40Z",
           "file": {
             "name": "asrex93vel.nc",
             "relative_path": "processed_uop_netcdfs/ASREX93/netCDF/asrex93vel.nc",
             "format": "NetCDF",
-            "size_bytes": 4506479,
-            "sha256": "dd06f1d0d535833694d1505c648ddfda5e5b830fb43c6fd2cb4fc63218156a73"
+            "size_bytes": 4504203,
+            "sha256": "e5466a95cb7a5dc1a63044ecfb4ddbd4c5d11eaf97bd8c6370f2b16eaa25b8df"
           },
           "links": []
         }
@@ -791,7 +791,7 @@
       "datasets": [
         {
           "id": "arabianseaflux_1hr",
-          "naming_authority": null,
+          "naming_authority": "edu.whoi.uop",
           "title": "Surface fluxes from a mooring deployed near the Findlater Jet in the Arabian Sea",
           "summary": "Surface fluxe data from a surface mooring deployed near the climatological mean axis of the Findlater Jet in the Arabian Sea. A moored array was deployed in order to improve understanding of air-sea interaction in the region, and in particular to investigate the oceanographic response to the strong, large-scale atmospheric forcing associated with the summer and winter monsoons",
           "status": "archived",
@@ -799,13 +799,13 @@
             "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
             "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Near the climatological mean axis of the Findlater Jet in the Arabian Sea",
           "time_start": "1994-10-16T00:37:30Z",
           "time_end": "1995-10-19T22:37:30Z",
           "granularity": {
             "temporal_resolution": "1 hour",
-            "temporal_resolution_iso": "PT1H",
+            "temporal_resolution_iso": "PT3600S",
             "n_samples": 8855,
             "time_coverage_duration": "P368D"
           },
@@ -928,22 +928,26 @@
             "name": "Robert Weller",
             "email": "rweller@whoi.edu",
             "url": "https://www.whoi.edu/profile/rweller",
-            "institution": null
+            "institution": "Woods Hole Oceanographic Institution"
           },
-          "publisher": null,
-          "institution": null,
-          "license": null,
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
           "citation": "Weller, R. (1995). Arabian Sea Experiment Meteorology [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-arabianseaflux_1hr_nc. Accessed {user_supplied_access_date}",
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
-          "standard_name_vocabulary": null,
-          "record_updated": "2026-11-05T21:29:59Z",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:46:39Z",
           "file": {
             "name": "arabianseaflux_1hr.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseaflux_1hr.nc",
             "format": "NetCDF",
-            "size_bytes": 594230,
-            "sha256": "1e765b609c618891c5783765dfbb83fe3eb665520dd40b829b2f047fe84ec290"
+            "size_bytes": 595254,
+            "sha256": "cbedbc028df0897ef5ef04d28c5f59974ab45729bc585cba74ab59905bff3b00"
           },
           "links": []
         },
@@ -957,7 +961,7 @@
             "OCEANOGRAPHY: GENERAL > Marine meteorology",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Near the climatological mean axis of the Findlater Jet in the Arabian Sea",
           "time_start": "1994-10-16T00:11:15Z",
           "time_end": "1995-10-19T23:48:45Z",
@@ -1071,13 +1075,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-05T21:29:41Z",
+          "record_updated": "2026-11-23T20:47:00Z",
           "file": {
             "name": "arabianseamet.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseamet.nc",
             "format": "NetCDF",
             "size_bytes": 3170712,
-            "sha256": "f622e936ca45d11bc7f08ecd21fd8a2707c9b10a826cbe2c824f4cf7048175ee"
+            "sha256": "d3a46fc3663218d226a79a3de9dec1f2a7ce8d65db5d5db8a29cda20dd807af5"
           },
           "links": []
         },
@@ -1091,13 +1095,13 @@
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
             "EARTH SCIENCE > Oceans > Salinity/Density"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Near the climatological mean axis of the Findlater Jet in the Arabian Sea",
           "time_start": "1994-10-16T00:00:00Z",
           "time_end": "1995-10-20T01:30:00Z",
           "granularity": {
             "temporal_resolution": "15 minutes",
-            "temporal_resolution_iso": "PT15M",
+            "temporal_resolution_iso": "PT900S",
             "n_samples": 35431,
             "time_coverage_duration": "P369D"
           },
@@ -1157,13 +1161,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-05T21:29:07Z",
+          "record_updated": "2026-11-23T20:48:03Z",
           "file": {
             "name": "arabianseasal.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseasal.nc",
             "format": "NetCDF",
-            "size_bytes": 1586779,
-            "sha256": "1db4ec054b257d2ec692cac6d7d9445d3bdda02bd1bad8aa8848e96572514084"
+            "size_bytes": 1587803,
+            "sha256": "7f74d54c2e18268f8ccdfbc863b87d4abe4064d22ccd22e0b116e782cf4c48b0"
           },
           "links": []
         },
@@ -1288,13 +1292,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "Near the climatological mean axis of the Findlater Jet in the Arabian Sea",
           "time_start": "1994-10-15T23:44:59Z",
           "time_end": "1995-10-20T01:15:00Z",
           "granularity": {
             "temporal_resolution": "15 minutes",
-            "temporal_resolution_iso": "PT15M",
+            "temporal_resolution_iso": "PT900S",
             "n_samples": 35431,
             "time_coverage_duration": "P369D"
           },
@@ -1364,13 +1368,1982 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T19:05:54Z",
+          "record_updated": "2026-11-23T20:46:18Z",
           "file": {
             "name": "arabianseavel.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseavel.nc",
             "format": "NetCDF",
-            "size_bytes": 3716223,
-            "sha256": "02a49d95bb2e0be8240d21549ab0cd1dd236c180a1b450ce078120ba16524723"
+            "size_bytes": 3714529,
+            "sha256": "9372f6ee480fa19d689519abfc2a0ac04af96816e2364ec89bf6f6eb49610a77"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "biowatt",
+      "acronym": "Biowatt1",
+      "title": "Bioluminescence and Optical Variability of the Sea Experiment 1 (Biowatt1)",
+      "status": "archived",
+      "summary": "Biowatt II, a part of the Biowatt program funded by the Office Of Naval Research, took place in the Sargasso Sea of the North Atlantic, roughly half way between Bermuda and Cape Hatteras, North Carolina. Working with T. Dickey (University of Southern California) and J. Marra (Lamont-Doherty Geological Observatory), the Upper Ocean Processes Group contributed to mooring deployments as a part of Biowatt II.",
+      "region": "At about 34° N 70° W, in the Sargasso Sea",
+      "location": {
+        "bbox": {
+          "lat_min": 34.040001,
+          "lat_max": 34.07,
+          "lon_min": -70.029999,
+          "lon_max": -69.980003
+        },
+        "points": [
+          {
+            "latitude": 34.07,
+            "longitude": -69.980003
+          },
+          {
+            "latitude": 34.040001,
+            "longitude": -69.989998
+          },
+          {
+            "latitude": 34.060001,
+            "longitude": -70.029999
+          }
+        ]
+      },
+      "time_start": "1987-02-28T17:02:06Z",
+      "time_end": "1987-11-23T15:54:00Z",
+      "keywords": [
+        "OCEANOGRAPHY: GENERAL > Marine meteorology",
+        "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+        "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature",
+        "OCEANOGRAPHY: PHYSICAL > Currents"
+      ],
+      "creators": [
+        "Bob Weller"
+      ],
+      "institutions": [
+        "Woods Hole Oceanographic Institution"
+      ],
+      "publishers": [
+        "Upper Ocean Processes Group"
+      ],
+      "licenses": [
+        "CC BY-NC 4.0"
+      ],
+      "n_datasets": 9,
+      "links": [],
+      "datasets": [
+        {
+          "id": "biowatt1met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from the first of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Meteorological data from a vector averaging wind recorder (VAWR) during the first of three surface moorings deployed consecutively from February to November 1987 for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These surface moorings were deployed in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-02-28T19:03:44Z",
+          "time_end": "1987-05-11T11:56:15Z",
+          "granularity": {
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
+            "n_samples": 13768,
+            "time_coverage_duration": "P71D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.07,
+              "lat_max": 34.07,
+              "lon_min": -69.980003,
+              "lon_max": -69.980003
+            },
+            "latitude": 34.07,
+            "longitude": -69.980003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "LW",
+            "shortwave radiation",
+            "RAIN",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "LW",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": null
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "RAIN",
+              "standard_name": "rainfall_rate",
+              "units": null
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 1 (Biowatt1) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt1met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:26:39Z",
+          "file": {
+            "name": "biowatt1met.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt1met.nc",
+            "format": "NetCDF",
+            "size_bytes": 654330,
+            "sha256": "267dd1067e39da6e8b2180bce736a9c8809c8827348985bb4d4b09ac1b14e81c"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt1temp",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Temperature data from the first of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Temperature data from Multi-variable moored system (MVMS) instruments at depths ranging from 14m to 160m during the first of three surface moorings deployed for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These moorings were deployed consecutively from February to November 1987 in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-02-28T17:02:06Z",
+          "time_end": "1987-05-11T16:57:21Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT1H",
+            "n_samples": 1729,
+            "time_coverage_duration": "P71D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.07,
+              "lat_max": 34.07,
+              "lon_min": -69.980003,
+              "lon_max": -69.980003
+            },
+            "latitude": 34.07,
+            "longitude": -69.980003
+          },
+          "depth": {
+            "min": 14,
+            "max": 160,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              14,
+              23,
+              43,
+              62,
+              81,
+              101,
+              160
+            ],
+            "n_levels": 7
+          },
+          "variables": [
+            "sea water temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "TEMP",
+              "long_name": "sea water temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 1 (Biowatt1) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt1temp_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-06T22:09:02Z",
+          "file": {
+            "name": "biowatt1temp.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt1temp.nc",
+            "format": "NetCDF",
+            "size_bytes": 91083,
+            "sha256": "5793b8e1ee43bab8f61e8e3358434c1c9d7240570a68755548280b5c1ec2d764"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt1vel",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Velocity data from the first of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Velocity data from vector measuring current meters (VMCMs) at depths ranging from 14m to 160m during the first of three surface moorings deployed for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These moorings were deployed consecutively from February to November 1987 in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Currents",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-02-28T17:02:06Z",
+          "time_end": "1987-05-11T16:57:21Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT1H",
+            "n_samples": 1729,
+            "time_coverage_duration": "P71D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.07,
+              "lat_max": 34.07,
+              "lon_min": -69.980003,
+              "lon_max": -69.980003
+            },
+            "latitude": 34.07,
+            "longitude": -69.980003
+          },
+          "depth": {
+            "min": 14,
+            "max": 160,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              14,
+              23,
+              43,
+              62,
+              81,
+              101,
+              160
+            ],
+            "n_levels": 7
+          },
+          "variables": [
+            "eastward sea water velocity",
+            "northward sea water velocity"
+          ],
+          "variable_details": [
+            {
+              "code": "UCUR",
+              "long_name": "eastward sea water velocity",
+              "standard_name": "eastward_sea_water_velocity",
+              "units": "cm s-1"
+            },
+            {
+              "code": "VCUR",
+              "long_name": "northward sea water velocity",
+              "standard_name": "northward_sea_water_velocity",
+              "units": "cm s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 1 (Biowatt1) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt1vel_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-19T19:29:54Z",
+          "file": {
+            "name": "biowatt1vel.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt1vel.nc",
+            "format": "NetCDF",
+            "size_bytes": 142567,
+            "sha256": "3cd3560ddc29bdcbeb2c3239821e9786f2cc8a87260f41461a63956eb6b63a59"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt2met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from the second of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Meteorological data from a vector averaging wind recorder (VAWR) during the second of three surface moorings deployed consecutively from February to November 1987 for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These surface moorings were deployed in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-05-13T17:03:45Z",
+          "time_end": "1987-08-30T12:03:44Z",
+          "granularity": {
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
+            "n_samples": 20889,
+            "time_coverage_duration": "P108D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.040001,
+              "lat_max": 34.040001,
+              "lon_min": -69.989998,
+              "lon_max": -69.989998
+            },
+            "latitude": 34.040001,
+            "longitude": -69.989998
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "LW",
+            "shortwave radiation",
+            "RAIN",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "LW",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": null
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "RAIN",
+              "standard_name": "rainfall_rate",
+              "units": null
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 2 (Biowatt2) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt2met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-20T21:28:15Z",
+          "file": {
+            "name": "biowatt2met.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt2met.nc",
+            "format": "NetCDF",
+            "size_bytes": 967654,
+            "sha256": "8ee5e383485affd3ed852ec5ae8b7307fe647f8aca5cb5764cfd0a4b9f2e5d76"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt2temp",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Temperature data from the second of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Temperature data from Multi-variable moored system (MVMS) instruments at depths ranging from 14m to 160m during the second of three surface moorings deployed for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These moorings were deployed consecutively from February to November 1987 in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-05-13T14:57:41Z",
+          "time_end": "1987-08-30T17:16:48Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 2619,
+            "time_coverage_duration": "P109D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.040001,
+              "lat_max": 34.040001,
+              "lon_min": -69.989998,
+              "lon_max": -69.989998
+            },
+            "latitude": 34.040001,
+            "longitude": -69.989998
+          },
+          "depth": {
+            "min": 14,
+            "max": 160,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              14,
+              23,
+              43,
+              62,
+              81,
+              101,
+              120,
+              160
+            ],
+            "n_levels": 8
+          },
+          "variables": [
+            "sea water temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "TEMP",
+              "long_name": "sea water temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 2 (Biowatt2) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt2temp_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-20T21:30:17Z",
+          "file": {
+            "name": "biowatt2temp.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt2temp.nc",
+            "format": "NetCDF",
+            "size_bytes": 131154,
+            "sha256": "794eb55c39a2b66712ac4cbee4b21e135d7b7aac34b9e3d5158307e5bc723c96"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt2vel",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Velocity data from the second of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Velocity data from vector measuring current meters (VMCMs) at depths ranging from 14m to 160m during the second of three surface moorings deployed for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These moorings were deployed consecutively from February to November 1987 in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Currents",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-05-13T14:57:41Z",
+          "time_end": "1987-08-30T17:16:48Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 2619,
+            "time_coverage_duration": "P109D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.040001,
+              "lat_max": 34.040001,
+              "lon_min": -69.989998,
+              "lon_max": -69.989998
+            },
+            "latitude": 34.040001,
+            "longitude": -69.989998
+          },
+          "depth": {
+            "min": 14,
+            "max": 160,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              14,
+              23,
+              43,
+              62,
+              81,
+              101,
+              120,
+              160
+            ],
+            "n_levels": 8
+          },
+          "variables": [
+            "eastward sea water velocity",
+            "northward sea water velocity"
+          ],
+          "variable_details": [
+            {
+              "code": "UCUR",
+              "long_name": "eastward sea water velocity",
+              "standard_name": "eastward_sea_water_velocity",
+              "units": "cm s-1"
+            },
+            {
+              "code": "VCUR",
+              "long_name": "northward sea water velocity",
+              "standard_name": "northward_sea_water_velocity",
+              "units": "cm s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 2 (Biowatt2) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt2vel_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-20T21:31:50Z",
+          "file": {
+            "name": "biowatt2vel.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt2vel.nc",
+            "format": "NetCDF",
+            "size_bytes": 218481,
+            "sha256": "044de3ef1dc1fd665c07945c0d77e2862c02d8a2159037baa217a3086f489d6b"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt3met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from the third of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Meteorological data from a vector averaging wind recorder (VAWR) during the last of three Biowatt surface moorings deployed consecutively from February to November 1987 for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These surface moorings were deployed in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-09-01T01:03:45Z",
+          "time_end": "1987-11-23T07:56:14Z",
+          "granularity": {
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
+            "n_samples": 15992,
+            "time_coverage_duration": "P83D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.060001,
+              "lat_max": 34.060001,
+              "lon_min": -70.029999,
+              "lon_max": -70.029999
+            },
+            "latitude": 34.060001,
+            "longitude": -70.029999
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "LW",
+            "shortwave radiation",
+            "RAIN",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "LW",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": null
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "RAIN",
+              "standard_name": "rainfall_rate",
+              "units": null
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 3 (Biowatt3) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt3met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:26:23Z",
+          "file": {
+            "name": "biowatt3met.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt3met.nc",
+            "format": "NetCDF",
+            "size_bytes": 752186,
+            "sha256": "4a79250a5767a8a9a90174124a8bbf06d75921a6aa8017db53d143d7b9f29142"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt3temp",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Temperature data from the last of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Temperature data from Multi-variable moored system (MVMS) instruments at depths ranging from 14m to 160m during the last of three surface moorings deployed for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These moorings were deployed consecutively from February to November 1987 in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-08-31T17:16:56Z",
+          "time_end": "1987-11-23T15:54:00Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 2016,
+            "time_coverage_duration": "P83D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.060001,
+              "lat_max": 34.060001,
+              "lon_min": -70.029999,
+              "lon_max": -70.029999
+            },
+            "latitude": 34.060001,
+            "longitude": -70.029999
+          },
+          "depth": {
+            "min": 14,
+            "max": 160,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              14,
+              23,
+              43,
+              62,
+              81,
+              101,
+              120,
+              160
+            ],
+            "n_levels": 8
+          },
+          "variables": [
+            "sea water temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "TEMP",
+              "long_name": "sea water temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 3 (Biowatt3) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt3temp_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T21:03:38Z",
+          "file": {
+            "name": "biowatt3temp.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt3temp.nc",
+            "format": "NetCDF",
+            "size_bytes": 107032,
+            "sha256": "f460471afc41a0830ff91043016018f39a07ff8c0a3d6f3e51102378765f52c7"
+          },
+          "links": []
+        },
+        {
+          "id": "biowatt3vel",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Velocity data from the last of three Biowatt experiments that took place in the Sargasso Sea of the North Atlantic in 1987.",
+          "summary": "Velocity data from vector measuring current meters (VMCMs) at depths ranging from 14m to 160m during the last of three surface moorings deployed for the Biowatt Experiment: Bioluminescence and Optical Variability of the Sea. These moorings were deployed consecutively from February to November 1987 in the Sargasso Sea, roughly half way between Bermuda and Cape Hatteras, North Carolina. The objectives of this experiment were to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Currents",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At about 34° N 70° W, in the Sargasso Sea",
+          "time_start": "1987-08-31T17:16:56Z",
+          "time_end": "1987-11-23T15:54:00Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 2016,
+            "time_coverage_duration": "P83D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 34.060001,
+              "lat_max": 34.060001,
+              "lon_min": -70.029999,
+              "lon_max": -70.029999
+            },
+            "latitude": 34.060001,
+            "longitude": -70.029999
+          },
+          "depth": {
+            "min": 14,
+            "max": 160,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              14,
+              23,
+              43,
+              62,
+              81,
+              101,
+              120,
+              160
+            ],
+            "n_levels": 8
+          },
+          "variables": [
+            "eastward sea water velocity",
+            "northward sea water velocity"
+          ],
+          "variable_details": [
+            {
+              "code": "UCUR",
+              "long_name": "eastward sea water velocity",
+              "standard_name": "eastward_sea_water_velocity",
+              "units": "cm s-1"
+            },
+            {
+              "code": "VCUR",
+              "long_name": "northward sea water velocity",
+              "standard_name": "northward_sea_water_velocity",
+              "units": "cm s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1987). Bioluminescence and Optical Variability of the Sea Experiment 3 (Biowatt3) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-biowatt3vel_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:29:06Z",
+          "file": {
+            "name": "biowatt3vel.nc",
+            "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt3vel.nc",
+            "format": "NetCDF",
+            "size_bytes": 175065,
+            "sha256": "53858225e486c6ca0fb2a045857e9b1040618630d17ca1b887434f408fb6a7ba"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "cblast",
+      "acronym": "CBLAST",
+      "title": "Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST)",
+      "status": "archived",
+      "summary": "The overall aim of the project is to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions.",
+      "region": "South of Martha's Vineyard, MA",
+      "location": {
+        "bbox": {
+          "lat_min": 40.991001,
+          "lat_max": 41.254002,
+          "lon_min": -70.605003,
+          "lon_max": -70.591003
+        },
+        "points": [
+          {
+            "latitude": 40.991001,
+            "longitude": -70.591003
+          },
+          {
+            "latitude": 41.153,
+            "longitude": -70.605003
+          },
+          {
+            "latitude": 41.254002,
+            "longitude": -70.591003
+          }
+        ]
+      },
+      "time_start": "2003-07-16T14:59:29Z",
+      "time_end": "2003-08-27T14:54:30Z",
+      "keywords": [
+        "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
+        "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes",
+        "OCEANOGRAPHY: GENERAL > Marine meteorology",
+        "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+      ],
+      "creators": [
+        "Bob Weller"
+      ],
+      "institutions": [
+        "Woods Hole Oceanographic Institution"
+      ],
+      "publishers": [
+        "Upper Ocean Processes Group"
+      ],
+      "licenses": [
+        "CC BY-NC 4.0"
+      ],
+      "n_datasets": 6,
+      "links": [],
+      "datasets": [
+        {
+          "id": "cb_iop_A_flux",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Surface fluxes from CBLAST mooring A that was deployed south of Martha's Vineyard, Massachusetts July, 2003.",
+          "summary": "Surface flux data from CBLAST mooring A that was deployed south of Martha's Vineyard, Massachusetts July, 2003. The overall aim of the project was to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
+            "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "South of Martha's Vineyard, MA",
+          "time_start": "2003-07-16T14:59:29Z",
+          "time_end": "2003-08-27T08:59:30Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1003,
+            "time_coverage_duration": "P41D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 40.991001,
+              "lat_max": 40.991001,
+              "lon_min": -70.591003,
+              "lon_max": -70.591003
+            },
+            "latitude": 40.991001,
+            "longitude": -70.591003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "sensible heat flux",
+            "latent heat flux",
+            "net heat flux",
+            "net longwave flux",
+            "net shortwave flux",
+            "specific humidity adjusted to 2m",
+            "air temperature adjusted to 2m",
+            "wind stress direction",
+            "eastward wind stress",
+            "wind stress magnitude",
+            "northward wind stress",
+            "sea temperature adjusted to skin",
+            "wind speed adjusted to 10m"
+          ],
+          "variable_details": [
+            {
+              "code": "QB",
+              "long_name": "sensible heat flux",
+              "standard_name": "surface_downward_sensible_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QH",
+              "long_name": "latent heat flux",
+              "standard_name": "surface_downward_latent_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QN",
+              "long_name": "net heat flux",
+              "standard_name": "surface_downward_heat_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "QL",
+              "long_name": "net longwave flux",
+              "standard_name": "surface_net_downward_longwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QS",
+              "long_name": "net shortwave flux",
+              "standard_name": "surface_net_downward_shortwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QQ_H",
+              "long_name": "specific humidity adjusted to 2m",
+              "standard_name": "specific_humidity",
+              "units": "g kg-1"
+            },
+            {
+              "code": "TA_H",
+              "long_name": "air temperature adjusted to 2m",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "TAUDIR",
+              "long_name": "wind stress direction",
+              "standard_name": "to_direction_of_surface_downward_stress",
+              "units": "degree"
+            },
+            {
+              "code": "TAUE",
+              "long_name": "eastward wind stress",
+              "standard_name": "surface_downward_eastward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUMAG",
+              "long_name": "wind stress magnitude",
+              "standard_name": "magnitude_of_surface_downward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUN",
+              "long_name": "northward wind stress",
+              "standard_name": "surface_downward_northward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TSKIN",
+              "long_name": "sea temperature adjusted to skin",
+              "standard_name": "sea_surface_skin_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "WS_H",
+              "long_name": "wind speed adjusted to 10m",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (2003). Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-cb_iop_A_flux_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:54:14Z",
+          "file": {
+            "name": "cb_iop_A_flux.nc",
+            "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_A_flux.nc",
+            "format": "NetCDF",
+            "size_bytes": 125135,
+            "sha256": "ae43eaf5102d9e4f80a82c315da0606f6aa6a847a0f391fbb81b68233ee8700a"
+          },
+          "links": []
+        },
+        {
+          "id": "cb_iop_A_met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from CBLAST mooring A that was deployed south of Martha's Vineyard, Massachusetts July, 2003.",
+          "summary": "Meteorological data from CBLAST mooring A that was deployed south of Martha's Vineyard, Massachusetts July, 2003. The overall aim of the project was to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "South of Martha's Vineyard, MA",
+          "time_start": "2003-07-16T14:59:29Z",
+          "time_end": "2003-08-27T08:59:30Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1003,
+            "time_coverage_duration": "P41D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 40.991001,
+              "lat_max": 40.991001,
+              "lon_min": -70.591003,
+              "lon_max": -70.591003
+            },
+            "latitude": 40.991001,
+            "longitude": -70.591003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "surface downwelling longwave radiation",
+            "shortwave radiation",
+            "precipitation rate",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature",
+            "sea water practical salinity",
+            "scalar wind velocity average"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "surface downwelling longwave radiation",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "precipitation rate",
+              "standard_name": "rainfall_rate",
+              "units": "mm h-1"
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "PSAL",
+              "long_name": "sea water practical salinity",
+              "standard_name": "sea_water_practical_salinity",
+              "units": "1"
+            },
+            {
+              "code": "WSPD",
+              "long_name": "scalar wind velocity average",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (2003). Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-cb_iop_A_met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:54:53Z",
+          "file": {
+            "name": "cb_iop_A_met.nc",
+            "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_A_met.nc",
+            "format": "NetCDF",
+            "size_bytes": 110428,
+            "sha256": "19ac9970fa39b013eb1ffc5ef7b96af229da40612e9718503a9d4633aec5a458"
+          },
+          "links": []
+        },
+        {
+          "id": "cb_iop_E_flux",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Surface fluxes from CBLAST mooring E that was deployed south of Martha's Vineyard, Massachusetts July, 2003.",
+          "summary": "Surface flux data from CBLAST mooring E that was deployed south of Martha's Vineyard, Massachusetts July, 2003. The overall aim of the project was to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
+            "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "South of Martha's Vineyard, MA",
+          "time_start": "2003-07-16T16:39:30Z",
+          "time_end": "2003-08-27T11:39:30Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1004,
+            "time_coverage_duration": "P41D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 41.153,
+              "lat_max": 41.153,
+              "lon_min": -70.605003,
+              "lon_max": -70.605003
+            },
+            "latitude": 41.153,
+            "longitude": -70.605003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "sensible heat flux",
+            "latent heat flux",
+            "net heat flux",
+            "net longwave flux",
+            "net shortwave flux",
+            "specific humidity adjusted to 2m",
+            "air temperature adjusted to 2m",
+            "wind stress direction",
+            "eastward wind stress",
+            "wind stress magnitude",
+            "northward wind stress",
+            "sea temperature adjusted to skin",
+            "wind speed adjusted to 10m"
+          ],
+          "variable_details": [
+            {
+              "code": "QB",
+              "long_name": "sensible heat flux",
+              "standard_name": "surface_downward_sensible_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QH",
+              "long_name": "latent heat flux",
+              "standard_name": "surface_downward_latent_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QN",
+              "long_name": "net heat flux",
+              "standard_name": "surface_downward_heat_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "QL",
+              "long_name": "net longwave flux",
+              "standard_name": "surface_net_downward_longwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QS",
+              "long_name": "net shortwave flux",
+              "standard_name": "surface_net_downward_shortwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QQ_H",
+              "long_name": "specific humidity adjusted to 2m",
+              "standard_name": "specific_humidity",
+              "units": "g kg-1"
+            },
+            {
+              "code": "TA_H",
+              "long_name": "air temperature adjusted to 2m",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "TAUDIR",
+              "long_name": "wind stress direction",
+              "standard_name": "to_direction_of_surface_downward_stress",
+              "units": "degree"
+            },
+            {
+              "code": "TAUE",
+              "long_name": "eastward wind stress",
+              "standard_name": "surface_downward_eastward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUMAG",
+              "long_name": "wind stress magnitude",
+              "standard_name": "magnitude_of_surface_downward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUN",
+              "long_name": "northward wind stress",
+              "standard_name": "surface_downward_northward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TSKIN",
+              "long_name": "sea temperature adjusted to skin",
+              "standard_name": "sea_surface_skin_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "WS_H",
+              "long_name": "wind speed adjusted to 10m",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (2003). Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-cb_iop_E_flux_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:19:22Z",
+          "file": {
+            "name": "cb_iop_E_flux.nc",
+            "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_E_flux.nc",
+            "format": "NetCDF",
+            "size_bytes": 125195,
+            "sha256": "d1db8649c354badba4e3a1cc05686bf60156d6c41d3d7485f51f666a547d43c5"
+          },
+          "links": []
+        },
+        {
+          "id": "cb_iop_E_met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from CBLAST mooring E that was deployed south of Martha's Vineyard, Massachusetts July, 2003.",
+          "summary": "Meteorological data from CBLAST mooring E that was deployed south of Martha's Vineyard, Massachusetts July, 2003. The overall aim of the project was to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "South of Martha's Vineyard, MA",
+          "time_start": "2003-07-16T16:39:30Z",
+          "time_end": "2003-08-27T11:39:30Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1004,
+            "time_coverage_duration": "P41D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 41.153,
+              "lat_max": 41.153,
+              "lon_min": -70.605003,
+              "lon_max": -70.605003
+            },
+            "latitude": 41.153,
+            "longitude": -70.605003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "surface downwelling longwave radiation",
+            "shortwave radiation",
+            "precipitation rate",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature",
+            "sea water practical salinity",
+            "scalar wind velocity average"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "surface downwelling longwave radiation",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "precipitation rate",
+              "standard_name": "rainfall_rate",
+              "units": "mm h-1"
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "PSAL",
+              "long_name": "sea water practical salinity",
+              "standard_name": "sea_water_practical_salinity",
+              "units": "1"
+            },
+            {
+              "code": "WSPD",
+              "long_name": "scalar wind velocity average",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (2003). Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-cb_iop_E_met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:18:26Z",
+          "file": {
+            "name": "cb_iop_E_met.nc",
+            "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_E_met.nc",
+            "format": "NetCDF",
+            "size_bytes": 110480,
+            "sha256": "46335c0c1eb0259f7155146a6889ca0ff513ac3e6f620ff77f75f10e8bc115f2"
+          },
+          "links": []
+        },
+        {
+          "id": "cb_iop_F_flux",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Surface fluxes from CBLAST mooring F that was deployed south of Martha's Vineyard, Massachusetts July, 2003.",
+          "summary": "Surface flux data from CBLAST mooring F that was deployed south of Martha's Vineyard, Massachusetts July, 2003. The overall aim of the project was to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
+            "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "South of Martha's Vineyard, MA",
+          "time_start": "2003-07-16T17:54:30Z",
+          "time_end": "2003-08-27T14:54:30Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1006,
+            "time_coverage_duration": "P41D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 41.254002,
+              "lat_max": 41.254002,
+              "lon_min": -70.591003,
+              "lon_max": -70.591003
+            },
+            "latitude": 41.254002,
+            "longitude": -70.591003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "sensible heat flux",
+            "latent heat flux",
+            "net heat flux",
+            "net longwave flux",
+            "net shortwave flux",
+            "specific humidity adjusted to 2m",
+            "air temperature adjusted to 2m",
+            "wind stress direction",
+            "eastward wind stress",
+            "wind stress magnitude",
+            "northward wind stress",
+            "sea temperature adjusted to skin",
+            "wind speed adjusted to 10m"
+          ],
+          "variable_details": [
+            {
+              "code": "QB",
+              "long_name": "sensible heat flux",
+              "standard_name": "surface_downward_sensible_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QH",
+              "long_name": "latent heat flux",
+              "standard_name": "surface_downward_latent_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QN",
+              "long_name": "net heat flux",
+              "standard_name": "surface_downward_heat_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "QL",
+              "long_name": "net longwave flux",
+              "standard_name": "surface_net_downward_longwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QS",
+              "long_name": "net shortwave flux",
+              "standard_name": "surface_net_downward_shortwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QQ_H",
+              "long_name": "specific humidity adjusted to 2m",
+              "standard_name": "specific_humidity",
+              "units": "g kg-1"
+            },
+            {
+              "code": "TA_H",
+              "long_name": "air temperature adjusted to 2m",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "TAUDIR",
+              "long_name": "wind stress direction",
+              "standard_name": "to_direction_of_surface_downward_stress",
+              "units": "degree"
+            },
+            {
+              "code": "TAUE",
+              "long_name": "eastward wind stress",
+              "standard_name": "surface_downward_eastward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUMAG",
+              "long_name": "wind stress magnitude",
+              "standard_name": "magnitude_of_surface_downward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUN",
+              "long_name": "northward wind stress",
+              "standard_name": "surface_downward_northward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TSKIN",
+              "long_name": "sea temperature adjusted to skin",
+              "standard_name": "sea_surface_skin_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "WS_H",
+              "long_name": "wind speed adjusted to 10m",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (2003). Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-cb_iop_F_flux_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:19:06Z",
+          "file": {
+            "name": "cb_iop_F_flux.nc",
+            "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_F_flux.nc",
+            "format": "NetCDF",
+            "size_bytes": 125315,
+            "sha256": "46fdcbc45b53cff045388619dd60303e922f1f71ab439e13a054dab4b37aa967"
+          },
+          "links": []
+        },
+        {
+          "id": "cb_iop_F_met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from CBLAST mooring F that was deployed south of Martha's Vineyard, Massachusetts July, 2003.",
+          "summary": "Meteorological data from CBLAST mooring F that was deployed south of Martha's Vineyard, Massachusetts July, 2003. The overall aim of the project was to observe and better understand the temporal and spatial variability of the upper ocean by investigating the processes responsible for the exchange of mass, momentum and heat between the ocean and the atmosphere under low wind conditions",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "South of Martha's Vineyard, MA",
+          "time_start": "2003-07-16T17:54:30Z",
+          "time_end": "2003-08-27T14:54:30Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1006,
+            "time_coverage_duration": "P41D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 41.254002,
+              "lat_max": 41.254002,
+              "lon_min": -70.591003,
+              "lon_max": -70.591003
+            },
+            "latitude": 41.254002,
+            "longitude": -70.591003
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "surface downwelling longwave radiation",
+            "shortwave radiation",
+            "precipitation rate",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature",
+            "sea water practical salinity",
+            "scalar wind velocity average"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "surface downwelling longwave radiation",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "precipitation rate",
+              "standard_name": "rainfall_rate",
+              "units": "mm h-1"
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "PSAL",
+              "long_name": "sea water practical salinity",
+              "standard_name": "sea_water_practical_salinity",
+              "units": "1"
+            },
+            {
+              "code": "WSPD",
+              "long_name": "scalar wind velocity average",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (2003). Coupled Boundary Layer - Air Sea Transfer Experiment (CBLAST) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-cb_iop_F_met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:18:43Z",
+          "file": {
+            "name": "cb_iop_F_met.nc",
+            "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_F_met.nc",
+            "format": "NetCDF",
+            "size_bytes": 110584,
+            "sha256": "7dc68fb263268a7c9e8eab5bf21c51a5b85d050f15a309db705b61fc5430e644"
           },
           "links": []
         }
@@ -1381,7 +3354,7 @@
       "acronym": "CMO",
       "title": "Coastal Mixing and Optics Experiment (CMO)",
       "status": "archived",
-      "summary": "The Coastal Mixing and Optics Experiment (CMO), funded by the Office Of Naval Research, took place over the New England continental shelf about 100 km south of Cape Cod, Massachusetts. The Upper Ocean Processes Group deployed a moored array with the objective of identifying and understanding the vertical mixing processes which control stratification on broad continental shelves.",
+      "summary": "The objective of the experiment was to improve understanding of the variability of upper-ocean bio-optical properties as affected by physical forcing. The experimental period (February to November 1987) included the development of stratification in the spring and the beginning of stratification breakdown in the fall. The site was occupied by three back-to-back deployments of a single surface mooring. The water depth was about 5370 m.",
       "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
       "location": {
         "bbox": {
@@ -1452,8 +3425,8 @@
           "time_start": "1996-08-03T21:07:29Z",
           "time_end": "1997-06-10T09:52:30Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 59622,
             "time_coverage_duration": "P310D"
           },
@@ -1517,13 +3490,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T20:21:30Z",
+          "record_updated": "2026-11-23T20:30:47Z",
           "file": {
             "name": "cmoalongsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoalongsal.nc",
             "format": "NetCDF",
             "size_bytes": 3370743,
-            "sha256": "a4a9a6c806cdbe4d75be4b1d5babba7b4176b6e3ada670c1721c62e56e12fd75"
+            "sha256": "ef9998327d732bcec60dc3096b8e1826b96ee6c48672bf133f14db5f0ecf9ea2"
           },
           "links": []
         },
@@ -1628,13 +3601,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-08-03T21:29:59Z",
           "time_end": "1997-06-10T09:52:30Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 59620,
             "time_coverage_duration": "P310D"
           },
@@ -1710,13 +3683,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T19:06:56Z",
+          "record_updated": "2026-11-23T20:34:19Z",
           "file": {
             "name": "cmoalongvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoalongvel.nc",
             "format": "NetCDF",
-            "size_bytes": 4329727,
-            "sha256": "0950312383182fa481e645ae3692b309ac91105513b1677da9dc21f9374fef1a"
+            "size_bytes": 4328279,
+            "sha256": "e29361d9b4d8f05d6d3a541858a7d2818da1235aff26729fb6b7a19926ee7534"
           },
           "links": []
         },
@@ -1730,7 +3703,7 @@
             "OCEANOGRAPHY: GENERAL > Marine meteorology",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-07-30T15:15:00Z",
           "time_end": "1997-06-13T14:00:00Z",
@@ -1844,13 +3817,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-03T21:31:46Z",
+          "record_updated": "2026-11-23T20:57:45Z",
           "file": {
             "name": "cmocentmet.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocentmet.nc",
             "format": "NetCDF",
             "size_bytes": 1395520,
-            "sha256": "a41779663383b54bd89e7f4797f3568824c10e4746d9e44e07d08567aa654cda"
+            "sha256": "4a4ce74ff028a7c71d44019232f2f098f3a768d30508ae516489ba0f8e6a22e0"
           },
           "links": []
         },
@@ -1869,8 +3842,8 @@
           "time_start": "1996-07-30T19:07:30Z",
           "time_end": "1997-06-12T18:30:00Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 60860,
             "time_coverage_duration": "P316D"
           },
@@ -1937,13 +3910,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T20:19:37Z",
+          "record_updated": "2026-11-23T20:32:43Z",
           "file": {
             "name": "cmocentsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocentsal.nc",
             "format": "NetCDF",
             "size_bytes": 4900711,
-            "sha256": "e177b381c97b62bcaec66cb37b4904365e2ac97cd4bb7f49c62109a80f0c978f"
+            "sha256": "28fd44912618f7668b721c7b860d38cde5544117b127b62cc8e6db9c99bb0c6b"
           },
           "links": []
         },
@@ -2055,13 +4028,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-07-30T19:07:30Z",
           "time_end": "1997-06-12T18:30:00Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 60860,
             "time_coverage_duration": "P316D"
           },
@@ -2143,13 +4116,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T19:16:02Z",
+          "record_updated": "2026-11-23T20:33:07Z",
           "file": {
             "name": "cmocentvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocentvel.nc",
             "format": "NetCDF",
-            "size_bytes": 10261567,
-            "sha256": "78b2e98bd8ad4cb8e2625386b322f0247bd90dc85d45b210edd334fed350f411"
+            "size_bytes": 10260167,
+            "sha256": "b2ad7d7e313002fae66919b823c4d82c58f08a80f8cb9cf1c1cb6a6e365edea0"
           },
           "links": []
         },
@@ -2163,13 +4136,13 @@
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
             "EARTH SCIENCE > Oceans > Salinity/Density"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-08-02T19:22:30Z",
           "time_end": "1997-06-12T09:22:30Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 60209,
             "time_coverage_duration": "P313D"
           },
@@ -2232,13 +4205,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T20:20:25Z",
+          "record_updated": "2026-11-23T20:32:01Z",
           "file": {
             "name": "cmoinsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoinsal.nc",
             "format": "NetCDF",
-            "size_bytes": 2920919,
-            "sha256": "d65c80b0055a765f52efb078bc4bb30cb3d4dcb3012f622a5955ffa037ef3f4a"
+            "size_bytes": 2921943,
+            "sha256": "44db46d704469260b859d8bf534b7b4c068a4bcd7778957549d3a9ebde360481"
           },
           "links": []
         },
@@ -2343,13 +4316,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-08-02T19:22:30Z",
           "time_end": "1997-06-12T09:30:00Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 60210,
             "time_coverage_duration": "P313D"
           },
@@ -2426,13 +4399,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T19:07:34Z",
+          "record_updated": "2026-11-23T20:33:31Z",
           "file": {
             "name": "cmoinvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoinvel.nc",
             "format": "NetCDF",
-            "size_bytes": 5335567,
-            "sha256": "80bae41be7835d78dee74017bf0522e74c8002bb3ec9941369fad2a10b7e1fcf"
+            "size_bytes": 5334127,
+            "sha256": "95fb143dc77c5708ede4e2f4479626f376637a5542468bd8823ebf4eedd928e7"
           },
           "links": []
         },
@@ -2446,13 +4419,13 @@
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
             "EARTH SCIENCE > Oceans > Salinity/Density"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-07-31T19:59:59Z",
           "time_end": "1997-06-16T10:52:30Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 61368,
             "time_coverage_duration": "P319D"
           },
@@ -2517,13 +4490,13 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-06T20:21:01Z",
+          "record_updated": "2026-11-23T20:31:24Z",
           "file": {
             "name": "cmooffsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmooffsal.nc",
             "format": "NetCDF",
-            "size_bytes": 3958439,
-            "sha256": "9506df06cb1573e818106eb33ca5b60cea34c7b61afc54c47d6280fe3189532e"
+            "size_bytes": 3959463,
+            "sha256": "d1f8ceb71501774f227e5e6e9dcda0add095605800cc2b24fab6a76d18cec23b"
           },
           "links": []
         },
@@ -2630,13 +4603,13 @@
             "OCEANOGRAPHY: PHYSICAL > Currents",
             "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
           ],
-          "keywords_vocabulary": null,
+          "keywords_vocabulary": "AGU Index Terms",
           "region": "The New England continental shelf about 100 km south of Cape Cod, Massachusetts",
           "time_start": "1996-07-31T19:59:59Z",
           "time_end": "1997-06-16T10:52:30Z",
           "granularity": {
-            "temporal_resolution": "7 minutes",
-            "temporal_resolution_iso": "PT7M",
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
             "n_samples": 61368,
             "time_coverage_duration": "P319D"
           },
@@ -2713,13 +4686,1424 @@
           "acknowledgement": "Support for this research was provided by the Office of Naval Research",
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
-          "record_updated": "2026-11-13T16:00:30Z",
+          "record_updated": "2026-11-23T20:27:07Z",
           "file": {
             "name": "cmooffvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmooffvel.nc",
             "format": "NetCDF",
-            "size_bytes": 5437471,
-            "sha256": "eaf7771b393b1fa051d56c425f8b06586e4ef7d1e0ee9d3839ae51d9e16d1010"
+            "size_bytes": 5436031,
+            "sha256": "92c567ebe44ac6456739d43cb33c7ca8492d19044a43866703a3e797725a6f1a"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "mlml89",
+      "acronym": "MLML89",
+      "title": "Marine Light - Mixed Layer Experiment 1989 (MLML89)",
+      "status": "archived",
+      "summary": "The Marine Light-Mixed Layer Experiment took place in the sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland. Data from two buoys, fielded in 1989 and 1991, are presented separately.",
+      "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland",
+      "location": {
+        "bbox": {
+          "lat_min": 59.488998,
+          "lat_max": 59.488998,
+          "lon_min": -20.826,
+          "lon_max": -20.826
+        },
+        "latitude": 59.488998,
+        "longitude": -20.826,
+        "points": [
+          {
+            "latitude": 59.488998,
+            "longitude": -20.826
+          }
+        ]
+      },
+      "time_start": "1989-04-13T04:26:15Z",
+      "time_end": "1989-06-11T13:29:16Z",
+      "keywords": [
+        "OCEANOGRAPHY: GENERAL > Marine meteorology",
+        "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+        "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature",
+        "OCEANOGRAPHY: PHYSICAL > Currents"
+      ],
+      "creators": [
+        "Al Plueddemann"
+      ],
+      "institutions": [
+        "Woods Hole Oceanographic Institution"
+      ],
+      "publishers": [
+        "Upper Ocean Processes Group"
+      ],
+      "licenses": [
+        "CC BY-NC 4.0"
+      ],
+      "n_datasets": 3,
+      "links": [],
+      "datasets": [
+        {
+          "id": "mlml89met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from a mooring deployed in the sub-Arctic North Atlantic Ocean for the MLML89 experiment in 1989.",
+          "summary": "Meteorological data from a vector averaging wind recorder (VAWR) for the Marine Light - Mixed Layer Experiment 1989 (MLML89). The MLML89 buoy was deployed approximately 275 miles south of Reykjavik, Iceland from April 1989 to June 1989. The objective was to develop an understanding of upper ocean physical processes and the links among physical, biological, and optical processes.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland",
+          "time_start": "1989-04-13T04:26:15Z",
+          "time_end": "1989-06-10T22:18:45Z",
+          "granularity": {
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
+            "n_samples": 11280,
+            "time_coverage_duration": "P58D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 59.488998,
+              "lat_max": 59.488998,
+              "lon_min": -20.826,
+              "lon_max": -20.826
+            },
+            "latitude": 59.488998,
+            "longitude": -20.826
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "LW",
+            "shortwave radiation",
+            "RAIN",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "LW",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": null
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "RAIN",
+              "standard_name": "rainfall_rate",
+              "units": null
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Al Plueddemann",
+            "email": "aplueddemann@whoi.edu",
+            "url": "https://www.whoi.edu/profile/aplueddemann",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Plueddemann, A. (1989). Marine Light - Mixed Layer Experiment 1989 (MLML89) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-mlml89met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:17:19Z",
+          "file": {
+            "name": "mlml89met.nc",
+            "relative_path": "processed_uop_netcdfs/MLML89/netCDF/mlml89met.nc",
+            "format": "NetCDF",
+            "size_bytes": 544738,
+            "sha256": "d14f2902977aa313ff040931a84a2d0a673a73f4be1fed3f4c7f2202d85057ba"
+          },
+          "links": []
+        },
+        {
+          "id": "mlml89temp",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Temperature data from a mooring deployed in the sub-Arctic North Atlantic Ocean for the MLML89 experiment in 1989.",
+          "summary": "Temperature data from multiple instrument types for the Marine Light - Mixed Layer Experiment 1989 (MLML89). The MLML89 buoy was deployed approximately 275 miles south of Reykjavik, Iceland from April 1989 to June 1989. The objective was to develop an understanding of upper ocean physical processes and the links among physical, biological, and optical processes.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland",
+          "time_start": "1989-04-13T04:30:43Z",
+          "time_end": "1989-06-10T21:30:14Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1410,
+            "time_coverage_duration": "P58D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 59.488998,
+              "lat_max": 59.488998,
+              "lon_min": -20.826,
+              "lon_max": -20.826
+            },
+            "latitude": 59.488998,
+            "longitude": -20.826
+          },
+          "depth": {
+            "min": 10,
+            "max": 750,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              10,
+              30,
+              50,
+              90,
+              110,
+              150,
+              200,
+              250,
+              350,
+              400,
+              450,
+              500,
+              550,
+              650,
+              700,
+              750
+            ],
+            "n_levels": 16
+          },
+          "variables": [
+            "sea water temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "TEMP",
+              "long_name": "sea water temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Al Plueddemann",
+            "email": "aplueddemann@whoi.edu",
+            "url": "https://www.whoi.edu/profile/aplueddemann",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Plueddemann, A. (1989). Marine Light - Mixed Layer Experiment 1989 (MLML89) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-mlml89temp_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:14:06Z",
+          "file": {
+            "name": "mlml89temp.nc",
+            "relative_path": "processed_uop_netcdfs/MLML89/netCDF/mlml89temp.nc",
+            "format": "NetCDF",
+            "size_bytes": 128282,
+            "sha256": "ac8677b28a23cf02ca202b3487b9ce0b5e08bdb1b4803b7dc5da25cf9f687420"
+          },
+          "links": []
+        },
+        {
+          "id": "mlml89vel",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Velocity data from a mooring deployed in the sub-Arctic North Atlantic Ocean for the MLML89 experiment in 1989.",
+          "summary": "Velocity data from multi-variable moored systems (MVMS) at depths ranging from 10m to 250m for the Marine Light - Mixed Layer Experiment 1989 (MLML89). The MLML89 buoy was deployed approximately 275 miles south of Reykjavik, Iceland from April 1989 to June 1989. The objective was to develop an understanding of upper ocean physical processes and the links among physical, biological, and optical processes.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Currents",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland",
+          "time_start": "1989-04-13T04:30:43Z",
+          "time_end": "1989-06-11T13:29:16Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 1426,
+            "time_coverage_duration": "P59D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 59.488998,
+              "lat_max": 59.488998,
+              "lon_min": -20.826,
+              "lon_max": -20.826
+            },
+            "latitude": 59.488998,
+            "longitude": -20.826
+          },
+          "depth": {
+            "min": 10,
+            "max": 250,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              10,
+              30,
+              50,
+              90,
+              110,
+              150,
+              250
+            ],
+            "n_levels": 7
+          },
+          "variables": [
+            "eastward sea water velocity",
+            "northward sea water velocity"
+          ],
+          "variable_details": [
+            {
+              "code": "UCUR",
+              "long_name": "eastward sea water velocity",
+              "standard_name": "eastward_sea_water_velocity",
+              "units": "cm s-1"
+            },
+            {
+              "code": "VCUR",
+              "long_name": "northward sea water velocity",
+              "standard_name": "northward_sea_water_velocity",
+              "units": "cm s-1"
+            }
+          ],
+          "creator": {
+            "name": "Al Plueddemann",
+            "email": "aplueddemann@whoi.edu",
+            "url": "https://www.whoi.edu/profile/aplueddemann",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Plueddemann, A. (1989). Marine Light - Mixed Layer Experiment 1989 (MLML89) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-mlml89vel_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:17:34Z",
+          "file": {
+            "name": "mlml89vel.nc",
+            "relative_path": "processed_uop_netcdfs/MLML89/netCDF/mlml89vel.nc",
+            "format": "NetCDF",
+            "size_bytes": 120967,
+            "sha256": "5d2cefcc40c9a0b08346b3d4d6e7c5c47f3a0d6e5bb514e5fcf5ad2f0514aed1"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "mlml91",
+      "acronym": "MLML91",
+      "title": "Marine Light - Mixed Layer Experiment 1991 (MLML91)",
+      "status": "archived",
+      "summary": "The Marine Light - Mixed Layer Experiment took place in the sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland, in 2822m of water. Data from a surface mooring fielded in 1991 is presented here.",
+      "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland.",
+      "location": {
+        "bbox": {
+          "lat_min": 59.5,
+          "lat_max": 59.59333,
+          "lon_min": -21,
+          "lon_max": -20.965
+        },
+        "points": [
+          {
+            "latitude": 59.5,
+            "longitude": -21
+          },
+          {
+            "latitude": 59.59333,
+            "longitude": -20.965
+          }
+        ]
+      },
+      "time_start": "1991-04-30T00:00:00Z",
+      "time_end": "1991-09-05T23:52:30Z",
+      "keywords": [
+        "OCEANOGRAPHY: GENERAL > Marine meteorology",
+        "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+        "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature",
+        "OCEANOGRAPHY: PHYSICAL > Currents"
+      ],
+      "creators": [
+        "Al Plueddemann"
+      ],
+      "institutions": [
+        "Woods Hole Oceanographic Institution"
+      ],
+      "publishers": [
+        "Upper Ocean Processes Group"
+      ],
+      "licenses": [
+        "CC BY-NC 4.0"
+      ],
+      "n_datasets": 3,
+      "links": [],
+      "datasets": [
+        {
+          "id": "mlml91met",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from a mooring deployed in the sub-Arctic North Atlantic Ocean for the MLML91 experiment in 1991.",
+          "summary": "Meteorological data from a vector averaging wind recorder (VAWR) for the Marine Light - Mixed Layer Experiment 1991 (MLML91). The MLML91 buoy was deployed approximately 275 miles south of Reykjavik, Iceland from April 1991 to September 1991. The objective was to develop an understanding of upper ocean physical processes and the links among physical, biological, and optical processes.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland.",
+          "time_start": "1991-04-30T00:07:29Z",
+          "time_end": "1991-09-05T23:52:30Z",
+          "granularity": {
+            "temporal_resolution": "15 minutes",
+            "temporal_resolution_iso": "PT900S",
+            "n_samples": 12384,
+            "time_coverage_duration": "P128D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 59.5,
+              "lat_max": 59.5,
+              "lon_min": -21,
+              "lon_max": -21
+            },
+            "latitude": 59.5,
+            "longitude": -21
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "surface downwelling longwave radiation",
+            "shortwave radiation",
+            "RAIN",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "surface downwelling longwave radiation",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "RAIN",
+              "standard_name": "rainfall_rate",
+              "units": null
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Al Plueddemann",
+            "email": "aplueddemann@whoi.edu",
+            "url": "https://www.whoi.edu/profile/aplueddemann",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Plueddemann, A. (1991). Marine Light - Mixed Layer Experiment 1991 (MLML91) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-mlml91met_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T19:16:59Z",
+          "file": {
+            "name": "mlml91met.nc",
+            "relative_path": "processed_uop_netcdfs/MLML91/netCDF/mlml91met.nc",
+            "format": "NetCDF",
+            "size_bytes": 593926,
+            "sha256": "4a396f963eb924ef0a1e9a0cd50802b74b13ba81ba2535b77f77a15228c6e20f"
+          },
+          "links": []
+        },
+        {
+          "id": "mlml91temp",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Temperature data from a mooring deployed in the sub-Arctic North Atlantic Ocean for the MLML91 experiment in 1991.",
+          "summary": "Temperature data from multiple subsurface instrument types for the Marine Light - Mixed Layer Experiment 1991 (MLML91). The MLML91 buoy was deployed approximately 275 miles south of Reykjavik, Iceland from April 1991 to September 1991. The objective was to develop an understanding of upper ocean physical processes and the links among physical, biological, and optical processes.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland.",
+          "time_start": "1991-04-30T00:00:00Z",
+          "time_end": "1991-09-05T23:44:59Z",
+          "granularity": {
+            "temporal_resolution": "15 minutes",
+            "temporal_resolution_iso": "PT900S",
+            "n_samples": 12384,
+            "time_coverage_duration": "P128D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 59.59333,
+              "lat_max": 59.59333,
+              "lon_min": -20.965,
+              "lon_max": -20.965
+            },
+            "latitude": 59.59333,
+            "longitude": -20.965
+          },
+          "depth": {
+            "min": 0,
+            "max": 310,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0,
+              10,
+              30,
+              50,
+              70,
+              80,
+              102,
+              118,
+              150,
+              166,
+              182,
+              198,
+              214,
+              230,
+              246,
+              310
+            ],
+            "n_levels": 16
+          },
+          "variables": [
+            "sea water temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "TEMP",
+              "long_name": "sea water temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Al Plueddemann",
+            "email": "aplueddemann@whoi.edu",
+            "url": "https://www.whoi.edu/profile/aplueddemann",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Plueddemann, A. (1991). Marine Light - Mixed Layer Experiment 1991 (MLML91) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-mlml91temp_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T21:21:32Z",
+          "file": {
+            "name": "mlml91temp.nc",
+            "relative_path": "processed_uop_netcdfs/MLML91/netCDF/mlml91temp.nc",
+            "format": "NetCDF",
+            "size_bytes": 918426,
+            "sha256": "0edaf4eb846bb0de866c5dcd5592f4fdc2efd1b6d33e161f360430b3444d6715"
+          },
+          "links": []
+        },
+        {
+          "id": "mlml91vel",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Velocity data from a mooring deployed in the sub-Arctic North Atlantic Ocean for the MLML91 experiment in 1991.",
+          "summary": "Velocity data from a combination of multi-variable moored systems (MVMS) and acoustic doppler current profilers (ADCPs) at depths ranging from 10m to 326m for the Marine Light - Mixed Layer Experiment 1991 (MLML91). The MLML91 buoy was deployed approximately 275 miles south of Reykjavik, Iceland from April 1991 to September 1991. The objective was to develop an understanding of upper ocean physical processes and the links among physical, biological, and optical processes.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Currents",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "Sub-Arctic North Atlantic ocean, approximately 275 miles south of Reykjavik, Iceland.",
+          "time_start": "1991-04-30T00:07:03Z",
+          "time_end": "1991-09-05T23:51:56Z",
+          "granularity": {
+            "temporal_resolution": "15 minutes",
+            "temporal_resolution_iso": "PT900S",
+            "n_samples": 12384,
+            "time_coverage_duration": "P128D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": 59.59333,
+              "lat_max": 59.59333,
+              "lon_min": -20.965,
+              "lon_max": -20.965
+            },
+            "latitude": 59.59333,
+            "longitude": -20.965
+          },
+          "depth": {
+            "min": 10,
+            "max": 326,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              10,
+              30,
+              50,
+              70,
+              86,
+              102,
+              118,
+              134,
+              150,
+              166,
+              182,
+              198,
+              214,
+              230,
+              246,
+              262,
+              278,
+              294,
+              310,
+              326
+            ],
+            "n_levels": 20
+          },
+          "variables": [
+            "eastward sea water velocity",
+            "northward sea water velocity"
+          ],
+          "variable_details": [
+            {
+              "code": "UCUR",
+              "long_name": "eastward sea water velocity",
+              "standard_name": "eastward_sea_water_velocity",
+              "units": "cm s-1"
+            },
+            {
+              "code": "VCUR",
+              "long_name": "northward sea water velocity",
+              "standard_name": "northward_sea_water_velocity",
+              "units": "cm s-1"
+            }
+          ],
+          "creator": {
+            "name": "Al Plueddemann",
+            "email": "aplueddemann@whoi.edu",
+            "url": "https://www.whoi.edu/profile/aplueddemann",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Plueddemann, A. (1991). Marine Light - Mixed Layer Experiment 1991 (MLML91) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-mlml91vel_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the Office of Naval Research",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T21:21:49Z",
+          "file": {
+            "name": "mlml91vel.nc",
+            "relative_path": "processed_uop_netcdfs/MLML91/netCDF/mlml91vel.nc",
+            "format": "NetCDF",
+            "size_bytes": 2110389,
+            "sha256": "3abb05912eea7800591e83f236f31a7075be07d5e7eb391434de760c21cb339d"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "toga_coare",
+      "acronym": null,
+      "title": "Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE)",
+      "status": "archived",
+      "summary": "The Tropical Ocean - Global Atmosphere Coupled Ocean - Atmosphere Response Experiment (TOGA COARE) was conceived in order to improve understanding of the principal processes responsible for coupling of the ocean and atmosphere in the western tropical Pacific warm pool region. The COARE field program included a wide variety of platforms and sensors. The Upper Ocean Processes Group, with funding from the National Science Foundation, deployed a surface mooring during the COARE intensive observation period for the determination of surface fluxes and upper ocean structure near the center of the warm pool. The water depth was approximatley 1740 m.",
+      "region": "At approximatley 1° 45´S, 156°E, in the western tropical Pacific warm pool.",
+      "location": {
+        "bbox": {
+          "lat_min": -1.75554,
+          "lat_max": -1.75554,
+          "lon_min": 155.994507,
+          "lon_max": 155.994507
+        },
+        "latitude": -1.75554,
+        "longitude": 155.994507,
+        "points": [
+          {
+            "latitude": -1.75554,
+            "longitude": 155.994507
+          }
+        ]
+      },
+      "time_start": "1992-10-21T04:31:53Z",
+      "time_end": "1993-03-04T00:03:45Z",
+      "keywords": [
+        "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
+        "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes",
+        "OCEANOGRAPHY: GENERAL > Marine meteorology",
+        "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+        "EARTH SCIENCE > Oceans > Salinity/Density",
+        "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature",
+        "OCEANOGRAPHY: PHYSICAL > Currents"
+      ],
+      "creators": [
+        "Bob Weller"
+      ],
+      "institutions": [
+        "Woods Hole Oceanographic Institution"
+      ],
+      "publishers": [
+        "Upper Ocean Processes Group"
+      ],
+      "licenses": [
+        "CC BY-NC 4.0"
+      ],
+      "n_datasets": 5,
+      "links": [],
+      "datasets": [
+        {
+          "id": "coareflux_1hr",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Surface fluxes from the UOP surface mooring of the TOGA COARE experiment, deployed in the western tropical Pacific warm pool.",
+          "summary": "Surface flux data from the Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE) mooring. The UOP TOGA COARE mooring was deployed at the center of a six mooring array in the western tropical Pacific warm pool from October 1992 to March 1993. The objective was to improve understanding of the processes responsible for the coupling of the ocean and atmosphere in this region by determining the surface fluxes and upper ocean structure near the center of the warm pool.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Air/sea interactions",
+            "ATMOSPHERIC COMPOSITION AND STRUCTURE > Air/sea constituent fluxes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At approximatley 1° 45´S, 156°E, in the western tropical Pacific warm pool.",
+          "time_start": "1992-10-21T20:00:00Z",
+          "time_end": "1993-03-03T23:00:00Z",
+          "granularity": {
+            "temporal_resolution": "1 hour",
+            "temporal_resolution_iso": "PT3600S",
+            "n_samples": 3196,
+            "time_coverage_duration": "P133D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": -1.75554,
+              "lat_max": -1.75554,
+              "lon_min": 155.994507,
+              "lon_max": 155.994507
+            },
+            "latitude": -1.75554,
+            "longitude": 155.994507
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "sensible heat flux",
+            "latent heat flux",
+            "net shortwave flux",
+            "net longwave flux",
+            "net heat flux",
+            "eastward wind stress",
+            "northward wind stress",
+            "wind stress magnitude",
+            "wind stress direction",
+            "wind speed adjusted to 10m",
+            "specific humidity adjusted to 2m",
+            "air temperature adjusted to 2m",
+            "sea temperature adjusted to skin"
+          ],
+          "variable_details": [
+            {
+              "code": "QB",
+              "long_name": "sensible heat flux",
+              "standard_name": "surface_downward_sensible_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QH",
+              "long_name": "latent heat flux",
+              "standard_name": "surface_downward_latent_heat_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QS",
+              "long_name": "net shortwave flux",
+              "standard_name": "surface_net_downward_shortwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QL",
+              "long_name": "net longwave flux",
+              "standard_name": "surface_net_downward_longwave_flux",
+              "units": "W m-2"
+            },
+            {
+              "code": "QN",
+              "long_name": "net heat flux",
+              "standard_name": "surface_downward_heat_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "TAUE",
+              "long_name": "eastward wind stress",
+              "standard_name": "surface_downward_eastward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUN",
+              "long_name": "northward wind stress",
+              "standard_name": "surface_downward_northward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUMAG",
+              "long_name": "wind stress magnitude",
+              "standard_name": "magnitude_of_surface_downward_stress",
+              "units": "N m-2"
+            },
+            {
+              "code": "TAUDIR",
+              "long_name": "wind stress direction",
+              "standard_name": "to_direction_of_surface_downward_stress",
+              "units": "degree"
+            },
+            {
+              "code": "WS_H",
+              "long_name": "wind speed adjusted to 10m",
+              "standard_name": "wind_speed",
+              "units": "m s-1"
+            },
+            {
+              "code": "QQ_H",
+              "long_name": "specific humidity adjusted to 2m",
+              "standard_name": "specific_humidity",
+              "units": "g kg-1"
+            },
+            {
+              "code": "TA_H",
+              "long_name": "air temperature adjusted to 2m",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "TSKIN",
+              "long_name": "sea temperature adjusted to skin",
+              "standard_name": "sea_surface_skin_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1993). Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-coareflux_1hr_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the National Science Foundation",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-24T21:21:07Z",
+          "file": {
+            "name": "coareflux_1hr.nc",
+            "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coareflux_1hr.nc",
+            "format": "NetCDF",
+            "size_bytes": 256966,
+            "sha256": "d678b88c8f5cb4bf58a6f6e49a6a7eedb6a9d5f1db4f3bd06cf483c84f5dfaae"
+          },
+          "links": []
+        },
+        {
+          "id": "coaremet",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Meteorological data from the UOP surface mooring of the TOGA COARE experiment, deployed in the western tropical Pacific warm pool.",
+          "summary": "Meteorological data from a vector measuring wind recorder (VAWR) from October 1992 to March 1993 for the Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE). The UOP TOGA COARE mooring was deployed at the center of a six mooring array in the western tropical Pacific warm pool. The objective was to improve understanding of the processes responsible for the coupling of the ocean and atmosphere in this region by determining the surface fluxes and upper ocean structure near the center of the warm pool.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: GENERAL > Marine meteorology",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At approximatley 1° 45´S, 156°E, in the western tropical Pacific warm pool.",
+          "time_start": "1992-10-21T19:33:45Z",
+          "time_end": "1993-03-04T00:03:45Z",
+          "granularity": {
+            "temporal_resolution": "7.5 minutes",
+            "temporal_resolution_iso": "PT450S",
+            "n_samples": 25573,
+            "time_coverage_duration": "P133D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": -1.75554,
+              "lat_max": -1.75554,
+              "lon_min": 155.994507,
+              "lon_max": 155.994507
+            },
+            "latitude": -1.75554,
+            "longitude": 155.994507
+          },
+          "depth": {
+            "min": 0,
+            "max": 0,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0
+            ],
+            "n_levels": 1
+          },
+          "variables": [
+            "air temperature",
+            "relative humidity",
+            "barometric pressure",
+            "surface downwelling longwave radiation",
+            "shortwave radiation",
+            "precipitation rate",
+            "eastward wind velocity",
+            "northward wind velocity",
+            "sea temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "AIRT",
+              "long_name": "air temperature",
+              "standard_name": "air_temperature",
+              "units": "degree_C"
+            },
+            {
+              "code": "RELH",
+              "long_name": "relative humidity",
+              "standard_name": "relative_humidity",
+              "units": "%"
+            },
+            {
+              "code": "ATMS",
+              "long_name": "barometric pressure",
+              "standard_name": "air_pressure",
+              "units": "mbar"
+            },
+            {
+              "code": "LW",
+              "long_name": "surface downwelling longwave radiation",
+              "standard_name": "surface_downwelling_longwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "SW",
+              "long_name": "shortwave radiation",
+              "standard_name": "surface_downwelling_shortwave_flux_in_air",
+              "units": "W m-2"
+            },
+            {
+              "code": "RAIN",
+              "long_name": "precipitation rate",
+              "standard_name": "rainfall_rate",
+              "units": "mm h-1"
+            },
+            {
+              "code": "UWND",
+              "long_name": "eastward wind velocity",
+              "standard_name": "eastward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "VWND",
+              "long_name": "northward wind velocity",
+              "standard_name": "northward_wind",
+              "units": "m s-1"
+            },
+            {
+              "code": "TEMP",
+              "long_name": "sea temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1993). Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-coaremet_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the National Science Foundation",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:29:58Z",
+          "file": {
+            "name": "coaremet.nc",
+            "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coaremet.nc",
+            "format": "NetCDF",
+            "size_bytes": 1177834,
+            "sha256": "ade2a43fae8356d83af2c3acf35044163f0a10734f20a3dfa758fd5d29798887"
+          },
+          "links": []
+        },
+        {
+          "id": "coaresal",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Salinity data from the UOP surface mooring of the TOGA COARE experiment, deployed in the western tropical Pacific warm pool.",
+          "summary": "Salinity data from 15 Seabird SBE16 Seacat sensors at depths ranging from 2m to 124m for the Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE). The UOP TOGA COARE mooring was deployed at the center of a six mooring array in the western tropical Pacific warm pool from October 1992 to March 1993. The objective was to improve understanding of the processes responsible for the coupling of the ocean and atmosphere in this region by determining the surface fluxes and upper ocean structure near the center of the warm pool.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Salinity/Density"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At approximatley 1° 45´S, 156°E, in the western tropical Pacific warm pool.",
+          "time_start": "1992-10-21T04:31:53Z",
+          "time_end": "1993-03-03T23:46:53Z",
+          "granularity": {
+            "temporal_resolution": "15 minutes",
+            "temporal_resolution_iso": "PT900S",
+            "n_samples": 12846,
+            "time_coverage_duration": "P133D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": -1.75554,
+              "lat_max": -1.75554,
+              "lon_min": 155.994507,
+              "lon_max": 155.994507
+            },
+            "latitude": -1.75554,
+            "longitude": 155.994507
+          },
+          "depth": {
+            "min": 2,
+            "max": 124,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              2,
+              9.77,
+              17.81,
+              21.79,
+              25.79,
+              33.79,
+              47.79,
+              54.79,
+              70.29,
+              78.29,
+              86.29,
+              94.29,
+              102.29,
+              110.29,
+              124
+            ],
+            "n_levels": 15
+          },
+          "variables": [
+            "sea water practical salinity"
+          ],
+          "variable_details": [
+            {
+              "code": "PSAL",
+              "long_name": "sea water practical salinity",
+              "standard_name": "sea_water_practical_salinity",
+              "units": "1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1993). Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-coaresal_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the National Science Foundation",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:30:13Z",
+          "file": {
+            "name": "coaresal.nc",
+            "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coaresal.nc",
+            "format": "NetCDF",
+            "size_bytes": 901912,
+            "sha256": "b543b704d6f1c9f80eae93ee0278eb8e0e9b0d485b13266610b5dfc454143d52"
+          },
+          "links": []
+        },
+        {
+          "id": "coaretemp",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Temperature data from the UOP surface mooring of the TOGA COARE experiment, deployed in the western tropical Pacific warm pool.",
+          "summary": "Temperature data from multiple instrument types at depths ranging from 0.45m to 260m for the Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE). The UOP TOGA COARE mooring was deployed at the center of a six mooring array in the western tropical Pacific warm pool from October 1992 to March 1993. The objective was to improve understanding of the processes responsible for the coupling of the ocean and atmosphere in this region by determining the surface fluxes and upper ocean structure near the center of the warm pool.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes",
+            "EARTH SCIENCE > Oceans > Ocean Temperature > Water Temperature"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At approximatley 1° 45´S, 156°E, in the western tropical Pacific warm pool.",
+          "time_start": "1992-10-21T04:31:53Z",
+          "time_end": "1993-03-03T23:46:53Z",
+          "granularity": {
+            "temporal_resolution": "15 minutes",
+            "temporal_resolution_iso": "PT900S",
+            "n_samples": 12846,
+            "time_coverage_duration": "P133D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": -1.75554,
+              "lat_max": -1.75554,
+              "lon_min": 155.994507,
+              "lon_max": 155.994507
+            },
+            "latitude": -1.75554,
+            "longitude": 155.994507
+          },
+          "depth": {
+            "min": 0.45,
+            "max": 260,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              0.45,
+              0.55,
+              1.1,
+              1.58,
+              2,
+              2.01,
+              2.5,
+              6.94,
+              7.44,
+              9.77,
+              11.19,
+              13.81,
+              15.26,
+              17.81,
+              19.3,
+              21.79,
+              25.29,
+              25.79,
+              29.79,
+              33.79,
+              41.79,
+              47.79,
+              54.79,
+              70.29,
+              78.29,
+              86.29,
+              94.29,
+              102.29,
+              110.29,
+              118.29,
+              126.29,
+              134.29,
+              150.29,
+              166.29,
+              182.29,
+              198.29,
+              214.29,
+              230.29,
+              260
+            ],
+            "n_levels": 39
+          },
+          "variables": [
+            "sea water temperature"
+          ],
+          "variable_details": [
+            {
+              "code": "TEMP",
+              "long_name": "sea water temperature",
+              "standard_name": "sea_water_temperature",
+              "units": "degree_C"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1993). Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-coaretemp_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the National Science Foundation",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-06T21:54:01Z",
+          "file": {
+            "name": "coaretemp.nc",
+            "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coaretemp.nc",
+            "format": "NetCDF",
+            "size_bytes": 2238351,
+            "sha256": "dea5fa0e9c64de7c85f484813d0a49a43df3c4587db9739f0489ed4f15c69d95"
+          },
+          "links": []
+        },
+        {
+          "id": "coarevel",
+          "naming_authority": "edu.whoi.uop",
+          "title": "Velocity data from the UOP surface mooring of the TOGA COARE experiment, deployed in the western tropical Pacific warm pool.",
+          "summary": "Velocity data from vector measuring current meters (VMCMs) at depths ranging from 7.44m to 340.5m for the Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE). The UOP TOGA COARE mooring was deployed at the center of a six mooring array in the western tropical Pacific warm pool from October 1992 to March 1993. The objective was to improve understanding of the processes responsible for the coupling of the ocean and atmosphere in this region by determining the surface fluxes and upper ocean structure near the center of the warm pool.",
+          "status": "archived",
+          "keywords": [
+            "OCEANOGRAPHY: PHYSICAL > Currents",
+            "OCEANOGRAPHY: PHYSICAL > Upper ocean and mixed layer processes"
+          ],
+          "keywords_vocabulary": "AGU Index Terms",
+          "region": "At approximatley 1° 45´S, 156°E, in the western tropical Pacific warm pool.",
+          "time_start": "1992-10-21T04:31:53Z",
+          "time_end": "1993-03-03T23:46:53Z",
+          "granularity": {
+            "temporal_resolution": "15 minutes",
+            "temporal_resolution_iso": "PT900S",
+            "n_samples": 12846,
+            "time_coverage_duration": "P133D"
+          },
+          "location": {
+            "bbox": {
+              "lat_min": -1.75554,
+              "lat_max": -1.75554,
+              "lon_min": 155.994507,
+              "lon_max": 155.994507
+            },
+            "latitude": -1.75554,
+            "longitude": 155.994507
+          },
+          "depth": {
+            "min": 7.44,
+            "max": 340.5,
+            "units": "m",
+            "positive": "down",
+            "levels": [
+              7.44,
+              11.19,
+              15.26,
+              19.3,
+              33.79,
+              41.79,
+              54.79,
+              70.79,
+              86.79,
+              102.79,
+              118.79,
+              134.79,
+              150.79,
+              166.79,
+              182.79,
+              198.79,
+              214.79,
+              230.79,
+              246.79,
+              262.79,
+              278.79,
+              294.79,
+              310.79,
+              326.79,
+              340.5
+            ],
+            "n_levels": 25
+          },
+          "variables": [
+            "eastward sea water velocity",
+            "northward sea water velocity"
+          ],
+          "variable_details": [
+            {
+              "code": "UCUR",
+              "long_name": "eastward sea water velocity",
+              "standard_name": "eastward_sea_water_velocity",
+              "units": "cm s-1"
+            },
+            {
+              "code": "VCUR",
+              "long_name": "northward sea water velocity",
+              "standard_name": "northward_sea_water_velocity",
+              "units": "cm s-1"
+            }
+          ],
+          "creator": {
+            "name": "Bob Weller",
+            "email": "rweller@whoi.edu",
+            "url": "https://www.whoi.edu/profile/rweller",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "publisher": {
+            "name": "Upper Ocean Processes Group",
+            "url": "https://uop.whoi.edu",
+            "institution": "Woods Hole Oceanographic Institution"
+          },
+          "institution": "Woods Hole Oceanographic Institution",
+          "license": "CC BY-NC 4.0",
+          "citation": "Weller, R. (1993). Tropical Ocean Global Atmosphere Coupled Ocean Atmosphere Response Experiment (TOGA COARE) [Data set]. Upper Ocean Processes Group, Woods Hole Oceanographic Institution. edu.whoi.uop-coarevel_nc. Accessed {user_supplied_access_date}",
+          "acknowledgement": "Support for this research was provided by the National Science Foundation",
+          "conventions": "CF-1.9",
+          "standard_name_vocabulary": "CF Standard Name Table v93",
+          "record_updated": "2026-11-23T20:29:23Z",
+          "file": {
+            "name": "coarevel.nc",
+            "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coarevel.nc",
+            "format": "NetCDF",
+            "size_bytes": 2702055,
+            "sha256": "b975378743864c9b5ca1b780f60b2012187bbe3b0155168ee0d51f5222e1abb2"
           },
           "links": []
         }

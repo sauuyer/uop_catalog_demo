@@ -9,8 +9,8 @@ feed the UOP data catalog JSON:
     project_metadata.xlsx   one row per project folder
 
 Everything that can be read from the files is read from the files. Fields the
-NetCDFs do not carry (platform, instrument, region, project summary, project
-status) get yellow "manual" columns. Re-running the script keeps whatever you
+NetCDFs do not carry (region, project summary, project status) get yellow
+"manual" columns. Re-running the script keeps whatever you
 typed in those columns (matched on dataset_id / project_id).
 
 Usage:
@@ -37,7 +37,7 @@ from openpyxl.utils import get_column_letter
 # --------------------------------------------------------------------------
 
 # Columns the NetCDFs cannot supply. Filled by hand, preserved across re-runs.
-DATASET_MANUAL = ["platform"]
+DATASET_MANUAL = []
 PROJECT_MANUAL = ["region", "project_summary", "project_status"]
 
 DATASET_COLUMNS = [
