@@ -25,7 +25,7 @@
     @media (max-width: 900px) { #uop-catalog .uc-layout { grid-template-columns: 1fr; } }
 
     /* ---- filters ---- */
-    #uop-catalog .uc-filters { background: var(--card); border: 1px solid var(--line); border-radius: 2px; }
+    #uop-catalog .uc-filters { background: var(--card); border: 1px solid var(--line); border-radius: 2px; position: relative; }
     #uop-catalog .uc-filters > summary { cursor: pointer; padding: 11px 14px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; list-style: none; }
     #uop-catalog .uc-filters > summary::-webkit-details-marker { display: none; }
     #uop-catalog .uc-body { padding: 0 14px 12px; }
@@ -60,6 +60,7 @@
     #uop-catalog .uc-sl.uc-sl-off .uc-sl-band { background: #9fb7c3; opacity: .6; }
     #uop-catalog .uc-sl-handle { position: absolute; width: 20px; height: 20px; margin: -7px 0 0 -7px; border-radius: 50%; border: 3px solid #fff; background: var(--accent); box-shadow: 0 1px 4px rgba(0,0,0,.4); cursor: grab; padding: 0; touch-action: none; }
     #uop-catalog .uc-sl-handle:active { cursor: grabbing; }
+    #uop-catalog .uc-sl-handle::after { content: ''; position: absolute; inset: -6px; }
     #uop-catalog .uc-sl-hist { position: absolute; display: flex; }
     #uop-catalog .uc-sl-hist i { display: block; background: #c9dde6; }
     #uop-catalog .uc-sl-ticks { position: absolute; }
@@ -87,12 +88,12 @@
     #uop-catalog .uc-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
     #uop-catalog .uc-seg button { border: 0; background: #fff; padding: 6px 14px; cursor: pointer; }
     #uop-catalog .uc-seg button + button { border-left: 1px solid var(--line); }
-    #uop-catalog .uc-seg button[aria-selected="true"] { background: var(--accent); color: #fff; font-weight: 600; }
+    #uop-catalog .uc-seg button[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
     #uop-catalog .uc-spacer { flex: 1; }
     #uop-catalog .uc-clearbtn { border: 1.5px solid #b4235a; background: #fff; color: #b4235a; border-radius: 2px; padding: 4px 10px; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
     #uop-catalog .uc-clearbtn:hover:not([aria-disabled="true"]) { background: #b4235a; color: #fff; }
     #uop-catalog .uc-clearbtn[aria-disabled="true"] { opacity: .4; cursor: default; }
-    #uop-catalog .uc-filters > summary .uc-clearbtn { padding: 2px 8px; font-size: 12.5px; }
+    #uop-catalog #uc-reset-top { position: absolute; top: 10px; right: 14px; padding: 2px 8px; font-size: 12.5px; z-index: 1; }
     #uop-catalog #uc-map { height: 310px; border-top: 1px solid var(--line); }
     #uop-catalog #uc-chart { border-top: 1px solid var(--line); overflow-x: auto; overflow-y: auto; max-height: 460px; }
     #uop-catalog #uc-chart svg { display: block; max-width: none; }
@@ -109,7 +110,7 @@
     #uop-catalog .uc-toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
     #uop-catalog .uc-tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
     #uop-catalog .uc-tabs button { border: 0; background: #fff; padding: 6px 14px; cursor: pointer; }
-    #uop-catalog .uc-tabs button[aria-selected="true"] { background: var(--accent); color: #fff; font-weight: 600; }
+    #uop-catalog .uc-tabs button[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
     #uop-catalog .uc-toolbar select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 2px; background: #fff; }
     #uop-catalog .uc-count { color: var(--muted); font-size: 14px; margin: 0; }
     #uop-catalog .uc-card { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--pc, var(--accent)); border-radius: 2px; padding: 12px 15px; margin-bottom: 10px; }
@@ -142,6 +143,10 @@
     #uop-catalog .uc-empty { background: var(--card); border: 1px dashed var(--line); border-radius: 2px; padding: 22px; color: var(--muted); }
     #uop-catalog .uc-empty ul { margin: 8px 0 0; padding-left: 18px; }
     #uop-catalog .uc-err { background: #fff4d6; color: #7a5200; padding: 14px; border-radius: 2px; margin-top: 12px; }
+    #uop-catalog .uc-coord-form { padding: 6px 10px 8px; border-top: 1px solid var(--line); background: var(--faint); }
+    #uop-catalog .uc-coord-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    #uop-catalog .uc-coord-row label { font-size: 13px; color: var(--muted); white-space: nowrap; }
+    #uop-catalog .uc-coord-row input { width: 90px; padding: 5px 7px; border: 1px solid var(--line); border-radius: 2px; font: inherit; font-size: 13.5px; }
   </style>
 </head>
 <body>
@@ -153,7 +158,8 @@
 
     <div class="uc-layout" id="uc-app" hidden>
       <details class="uc-filters" id="uc-filters" open>
-        <summary><span>Filters</span> <button type="button" class="uc-clearbtn" id="uc-reset-top" aria-disabled="true">✕ Clear filters</button></summary>
+        <summary><span>Filters</span></summary>
+        <button type="button" class="uc-clearbtn" id="uc-reset-top" aria-disabled="true">✕ Clear filters</button>
         <div class="uc-body">
           <fieldset id="uc-f-project"><legend>Project</legend><div class="uc-list"></div></fieldset>
 
@@ -186,26 +192,38 @@
       <main>
         <div class="uc-viz">
           <div class="uc-vizbar">
-            <div class="uc-seg" role="tablist" aria-label="How to view the datasets">
-              <button role="tab" data-view="map" aria-selected="true">Map</button>
-              <button role="tab" data-view="time" aria-selected="false">Project timeline</button>
-              <button role="tab" data-view="vardepth" aria-selected="false">Water column variables by depth</button>
-              <button role="tab" data-view="none" aria-selected="false">Hide</button>
+            <div class="uc-seg" role="group" aria-label="How to view the datasets">
+              <button data-view="map" aria-pressed="true">Map</button>
+              <button data-view="time" aria-pressed="false">Project timeline</button>
+              <button data-view="vardepth" aria-pressed="false">Water column variables by depth</button>
+              <button data-view="none" aria-pressed="false">Hide</button>
             </div>
             <span class="uc-spacer"></span>
             <span class="uc-sub" id="uc-vizhelp"></span>
-            <button class="uc-btn-sm" id="uc-draw" type="button">▭ Draw filter box</button><button class="uc-clearbtn" id="uc-clearbox" type="button" hidden>✕ Clear map box</button><button class="uc-clearbtn" id="uc-cleartime" type="button" hidden>✕ Clear period</button><button class="uc-clearbtn" id="uc-cleardepth" type="button" hidden>✕ Clear depth range</button>
+            <button class="uc-btn-sm" id="uc-draw" type="button" aria-pressed="false">▭ Draw filter box</button><button class="uc-clearbtn" id="uc-clearbox" type="button" hidden>✕ Clear map box</button><button class="uc-clearbtn" id="uc-cleartime" type="button" hidden>✕ Clear period</button><button class="uc-clearbtn" id="uc-cleardepth" type="button" hidden>✕ Clear depth range</button>
           </div>
-          <div id="uc-map" role="img" aria-label="Map of measurement locations"></div>
+          <div id="uc-coords" hidden>
+            <form class="uc-coord-form" onsubmit="return false" aria-label="Filter by bounding box coordinates">
+              <div class="uc-coord-row">
+                <label for="uc-cn">North °</label><input id="uc-cn" type="number" min="-90" max="90" step="any" placeholder="90">
+                <label for="uc-cs">South °</label><input id="uc-cs" type="number" min="-90" max="90" step="any" placeholder="-90">
+                <label for="uc-cw">West °</label><input id="uc-cw" type="number" min="-180" max="180" step="any" placeholder="-180">
+                <label for="uc-ce">East °</label><input id="uc-ce" type="number" min="-180" max="180" step="any" placeholder="180">
+                <button type="button" id="uc-capply" class="uc-btn-sm">Apply</button>
+                <button type="button" id="uc-cclear" class="uc-btn-sm">Clear</button>
+              </div>
+            </form>
+          </div>
+          <div id="uc-map" role="region" aria-label="Map of measurement locations"></div>
           <div id="uc-chart"></div>
           <p class="uc-hover" id="uc-hover" hidden></p>
         </div>
 
         <div class="uc-chips" id="uc-active"></div>
         <div class="uc-toolbar">
-          <div class="uc-tabs" role="tablist" aria-label="Result type">
-            <button role="tab" id="uc-tab-projects" data-tab="projects" aria-selected="true">Projects</button>
-            <button role="tab" id="uc-tab-datasets" data-tab="datasets" aria-selected="false">Datasets</button>
+          <div class="uc-tabs" role="group" aria-label="Result type">
+            <button id="uc-tab-projects" data-tab="projects" aria-pressed="true">Projects</button>
+            <button id="uc-tab-datasets" data-tab="datasets" aria-pressed="false">Datasets</button>
           </div>
           <span class="uc-count" id="uc-count" aria-live="polite"></span>
           <span style="flex:1"></span>
@@ -803,13 +821,23 @@
       rows.forEach((r, i) => {
         const y = TOP + i * RH, x0 = x(r.startMs), w = Math.max(4, x(r.endMs) - x0);
         const name = r.p.short.length > 28 ? r.p.short.slice(0, 27) + '…' : r.p.short;
+        const hoverHtmlStr = `<strong>${esc(r.p.title)}</strong> · ${esc(periodText(r.startMs, r.endMs))} · ${r.n} dataset${r.n === 1 ? '' : 's'}${r.p.region ? ' · ' + esc(r.p.region) : ''}`;
+        const ariaLbl = `${r.p.title}: ${periodText(r.startMs, r.endMs)}, ${r.n} dataset${r.n === 1 ? '' : 's'}${r.p.region ? ', ' + r.p.region : ''}`;
         body += `<text class="uc-ch-h" x="${LAB - 8}" y="${y + RH / 2 + 4}" text-anchor="end">${esc(name)}</text>`
-          + `<rect x="${x0.toFixed(1)}" y="${y + 6}" width="${w.toFixed(1)}" height="${RH - 12}" rx="1" fill="${r.p.color}"/>`;
+          + `<rect x="${x0.toFixed(1)}" y="${y + 6}" width="${w.toFixed(1)}" height="${RH - 12}" rx="1" fill="${r.p.color}" tabindex="0" role="img" aria-label="${esc(ariaLbl)}" data-hover="${esc(hoverHtmlStr)}"/>`;
       });
       if (!rows.length) body = `<text x="${(LAB + pw / 2).toFixed(1)}" y="${TOP + RH / 2 + 4}" text-anchor="middle">No projects match the current filters.</text>`;
       const { f, t } = timeBounds(state);
       const selR = (f != null || t != null) ? `<rect id="uc-sel" x="${x(f ?? t0).toFixed(1)}" y="${TOP - 4}" width="${Math.max(2, x(t ?? t1) - x(f ?? t0)).toFixed(1)}" height="${H - TOP - BOTAX}" fill="#0b6e8f" fill-opacity=".14" stroke="#0b6e8f"/>` : '';
       host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Timeline of projects in the results">${grid}${body}${selR}<rect id="uc-brush" x="${LAB}" y="${TOP - 4}" width="${pw}" height="${H - TOP - BOTAX}" fill="transparent" style="cursor:crosshair"/></svg>`;
+      host.querySelectorAll('[data-hover]').forEach(el => {
+        el.addEventListener('focus', () => { const hv = $('#uc-hover'); hv.innerHTML = el.dataset.hover; hv.hidden = false; });
+        el.addEventListener('blur', () => { $('#uc-hover').innerHTML = ''; });
+      });
+      const tSr = document.createElement('p'); tSr.className = 'uc-sr';
+      const tPeriod = rows.length ? `${fmtMonth(Math.min(...rows.map(r => r.startMs)))} to ${fmtMonth(Math.max(...rows.map(r => r.endMs)))}` : 'no data';
+      tSr.textContent = `Showing ${rows.length} project${rows.length === 1 ? '' : 's'} from ${tPeriod}.`;
+      host.appendChild(tSr);
       attachBrush(host.querySelector('svg'), {
         axis: 'x', a: LAB, b: LAB + pw, y0: TOP - 4, y1: H - 4 - BOTAX,
         at: p => { const i = Math.floor((p.y - TOP) / RH); return i >= 0 && i < rows.length ? rows[i] : null; },
@@ -883,9 +911,26 @@
         body += `<text class="uc-ch-h" text-anchor="middle" x="${(cx0 + slot / 2).toFixed(1)}" y="${TOP + PH + 18}">${ls.map((t, n) => `<tspan x="${(cx0 + slot / 2).toFixed(1)}" dy="${n ? 14 : 0}">${esc(t)}</tspan>`).join('')}</text>`;
       });
       if (!gs.length) body += `<text x="${(L + pw / 2).toFixed(1)}" y="${TOP + 40}" text-anchor="middle">${list.length ? 'None of the datasets in the results have water-column variables.' : 'No datasets match the current filters.'}</text>`;
+      let focusRects = '';
+      cols.forEach((col, i) => {
+        const cx0 = L + slot * i;
+        const vs2 = uniq(col.items.flatMap(d => d.vkeys.filter(k => varInfo.get(k).group === col.g))).map(k => varInfo.get(k).label);
+        const pn2 = uniq(col.items.map(d => d.project.short)), pshow2 = pn2.length > 5 ? pn2.slice(0, 5).join(', ') + ` +${pn2.length - 5} more` : pn2.join(', ');
+        const mins2 = col.items.map(d => d.dMin).filter(n => n != null), maxs2 = col.items.map(d => d.dMax).filter(n => n != null);
+        const hStr = `<strong>${esc(col.g)}</strong> · ${esc(vs2.join(', '))} · ${col.items.length} dataset${col.items.length === 1 ? '' : 's'} · ${esc(pshow2)} · depth ${mins2.length ? esc(depthText({ min: Math.min(...mins2), max: Math.max(...maxs2) })) : '—'}`;
+        const aLbl = `${col.g}: ${vs2.join(', ')}, ${col.items.length} dataset${col.items.length === 1 ? '' : 's'}, ${pshow2}, depth ${mins2.length ? depthText({ min: Math.min(...mins2), max: Math.max(...maxs2) }) : 'unknown'}`;
+        focusRects += `<rect x="${cx0.toFixed(1)}" y="${TOP}" width="${slot.toFixed(1)}" height="${PH}" fill="transparent" tabindex="0" role="img" aria-label="${esc(aLbl)}" data-hover="${esc(hStr)}"/>`;
+      });
       const lo = isNum(state.dmin) ? +state.dmin : 0, hi = isNum(state.dmax) ? +state.dmax : depthMax;
       const selR = depthActive(state) ? `<rect id="uc-sel" x="${L}" y="${y(lo).toFixed(1)}" width="${pw}" height="${Math.max(2, y(hi) - y(lo)).toFixed(1)}" fill="#0b6e8f" fill-opacity=".14" stroke="#0b6e8f"/>` : '';
-      host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Depths at which each group of variables is measured, for the datasets in the results">${grid}${body}${selR}<rect id="uc-brush" x="${L}" y="${TOP}" width="${pw}" height="${PH}" fill="transparent" style="cursor:crosshair"/></svg>`;
+      host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Depths at which each group of variables is measured, for the datasets in the results">${grid}${body}${focusRects}${selR}<rect id="uc-brush" x="${L}" y="${TOP}" width="${pw}" height="${PH}" fill="transparent" style="cursor:crosshair"/></svg>`;
+      host.querySelectorAll('[data-hover]').forEach(el => {
+        el.addEventListener('focus', () => { const hv = $('#uc-hover'); hv.innerHTML = el.dataset.hover; hv.hidden = false; });
+        el.addEventListener('blur', () => { $('#uc-hover').innerHTML = ''; });
+      });
+      const vdSr = document.createElement('p'); vdSr.className = 'uc-sr';
+      vdSr.textContent = `Showing ${gs.length} variable group${gs.length === 1 ? '' : 's'} across ${ents.length} ocean basin${ents.length === 1 ? '' : 's'}, depths 0–${depthMax} m.`;
+      host.appendChild(vdSr);
       attachBrush(host.querySelector('svg'), {
         axis: 'y', a: TOP, b: TOP + PH, x0: L, x1: W - R,
         at: p => {
@@ -915,7 +960,7 @@
     function renderMap(list) {
       if (typeof L === 'undefined') { $('#uc-map').innerHTML = '<div class="uc-mapnote">The map could not be loaded.</div>'; return; }
       if (!map) {
-        map = L.map('uc-map', { worldCopyJump: true, scrollWheelZoom: false }).setView([30, -40], 2);
+        map = L.map('uc-map', { worldCopyJump: true, scrollWheelZoom: false, keyboard: true }).setView([30, -40], 2);
         L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 12, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
         layer = L.layerGroup().addTo(map); areaLayer = L.layerGroup().addTo(map);
         map.on('mousedown', e => {
@@ -952,6 +997,7 @@
         const m = L.circleMarker([s.lat, s.lon], { radius: 7 + Math.min(s.items.length, 5), color: '#fff', weight: 2, fillColor: s.project.color, fillOpacity: .92 });
         m.bindPopup(`<strong>${esc(s.project.short)}</strong><br>${esc(fmtLat(s.lat))}, ${esc(fmtLon(s.lon))}<br>${s.items.length} dataset${s.items.length === 1 ? '' : 's'}<br><button data-project="${esc(s.project.id)}">Show this project</button>`);
         m.bindTooltip(`${s.project.short} · ${s.items.length}`); m.addTo(layer); pts.push([s.lat, s.lon]);
+        m.on('add', () => { const el = m.getElement(); if (!el) return; el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', `${s.project.short}: ${fmtLat(s.lat)}, ${fmtLon(s.lon)}, ${s.items.length} dataset${s.items.length === 1 ? '' : 's'}`); el.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); m.openPopup(); } }); });
       });
       if (areaActive(state)) {
         const s = isNum(state.s) ? +state.s : -90, n = isNum(state.n) ? +state.n : 90, w = isNum(state.w) ? +state.w : -180, e = isNum(state.e) ? +state.e : 180;
@@ -963,7 +1009,8 @@
     function renderViz(res) {
       const v = state.view;
       if (v !== 'map' && boxMode) endBoxMode();
-      root.querySelectorAll('.uc-seg button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.view === v)));
+      root.querySelectorAll('.uc-seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+      const coordsEl = $('#uc-coords'); if (coordsEl) { coordsEl.hidden = v !== 'map'; if (v === 'map') { $('#uc-cn').value = state.n || ''; $('#uc-cs').value = state.s || ''; $('#uc-cw').value = state.w || ''; $('#uc-ce').value = state.e || ''; } }
       $('#uc-map').hidden = v !== 'map'; $('#uc-chart').hidden = v !== 'time' && v !== 'vardepth';
       $('#uc-hover').hidden = v !== 'time' && v !== 'vardepth'; $('#uc-hover').innerHTML = ''; $('#uc-draw').hidden = v !== 'map'; $('#uc-clearbox').hidden = v !== 'map' || !areaActive(state);
       $('#uc-cleartime').hidden = v !== 'time' || !timeActive(state);
@@ -995,7 +1042,7 @@
       const order = [], seen = new Set();
       res.list.forEach(d => { if (!seen.has(d.project.id)) { seen.add(d.project.id); order.push(d.project); } });
       const projMatch = order.map(p => ({ p, m: res.list.filter(d => d.project.id === p.id) }));
-      root.querySelectorAll('.uc-tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === state.tab)));
+      root.querySelectorAll('.uc-tabs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tab === state.tab)));
       $('#uc-tab-projects').textContent = `Projects (${projMatch.length})`;
       $('#uc-tab-datasets').textContent = `Datasets (${res.list.length})`;
       $('#uc-count').textContent = `${res.list.length} of ${datasets.length} datasets in ${projMatch.length} of ${projects.length} projects`;
@@ -1014,11 +1061,11 @@
     function startBoxMode() {
       if (!map || state.view !== 'map') return;
       boxMode = true; map.dragging.disable(); map.getContainer().style.cursor = 'crosshair';
-      $('#uc-draw').textContent = 'Drag on the map…'; $('#uc-draw').classList.add('uc-on');
+      $('#uc-draw').textContent = 'Drag on the map…'; $('#uc-draw').classList.add('uc-on'); $('#uc-draw').setAttribute('aria-pressed', 'true');
     }
     function endBoxMode() {
       boxMode = false; boxStart = null; if (map) { map.dragging.enable(); map.getContainer().style.cursor = ''; }
-      $('#uc-draw').textContent = '▭ Draw filter box'; $('#uc-draw').classList.remove('uc-on');
+      $('#uc-draw').textContent = '▭ Draw filter box'; $('#uc-draw').classList.remove('uc-on'); $('#uc-draw').setAttribute('aria-pressed', 'false');
     }
     function bind() {
       let t, rz;
@@ -1033,6 +1080,9 @@
         update();
       }));
       $('#uc-draw').addEventListener('click', () => { boxMode ? endBoxMode() : startBoxMode(); });
+      const applyCoords = () => { const r = x => Math.round(x * 100) / 100; const n = $('#uc-cn').value, s = $('#uc-cs').value, w = $('#uc-cw').value, e = $('#uc-ce').value; state.n = isNum(n) ? String(r(clamp(+n, -90, 90))) : ''; state.s = isNum(s) ? String(r(clamp(+s, -90, 90))) : ''; state.w = isNum(w) ? String(r(clamp(+w, -180, 180))) : ''; state.e = isNum(e) ? String(r(clamp(+e, -180, 180))) : ''; update(); };
+      $('#uc-capply').addEventListener('click', applyCoords);
+      $('#uc-cclear').addEventListener('click', () => { clearKind(state, 'area'); update(); });
       $('#uc-clearbox').addEventListener('click', () => { clearKind(state, 'area'); update(); });
       $('#uc-cleartime').addEventListener('click', () => { clearKind(state, 'time'); update(); });
       $('#uc-cleardepth').addEventListener('click', () => { clearKind(state, 'depth'); update(); });
