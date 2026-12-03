@@ -735,7 +735,7 @@
         <details class="uc-more"><summary>Show ${matching.length} dataset${matching.length === 1 ? '' : 's'}</summary>
           <div class="uc-scroll"><table class="uc-vars"><thead><tr><th>Dataset</th><th>Variables</th><th>Period</th><th>Depth</th><th>Sampling</th></tr></thead><tbody>${rows}</tbody></table></div>
         </details>
-        <div class="uc-actions"><button class="uc-btn" data-viewproject="${esc(p.id)}">Open ${matching.length} dataset${matching.length === 1 ? '' : 's'} as cards</button>${p.project_url ? `<a class="uc-btn uc-ghost" href="${esc(p.project_url)}" target="_blank" rel="noopener">Project page</a>` : ''}${links}</div>
+        <div class="uc-actions"><button class="uc-btn" data-viewproject="${esc(p.id)}">Open ${matching.length} dataset${matching.length === 1 ? '' : 's'} as cards</button>${p.project_url ? `<a class="uc-btn" href="${esc(p.project_url)}" target="_blank" rel="noopener">Project page</a>` : ''}${links}</div>
       </article>`;
     }
     function emptyState() {
