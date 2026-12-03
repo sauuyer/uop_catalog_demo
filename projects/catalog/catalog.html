@@ -45,9 +45,9 @@
 
 <main id="uop-catalog-frame-wrap">
   <!-- The catalog lives in an iframe so none of the site stylesheets above can reach it.
-       Point src at the deployed catalog page (index.html in the catalog folder). -->
-  <iframe id="uop-catalog-frame" src="index.html" title="UOP project and dataset catalog"></iframe>
-  <noscript><p><a href="index.html">Open the UOP data catalog</a></p></noscript>
+       Point src at the deployed catalog page (catalog_mechanics.html in the catalog folder). -->
+  <iframe id="uop-catalog-frame" src="catalog_mechanics.html" title="UOP project and dataset catalog"></iframe>
+  <noscript><p><a href="catalog_mechanics.html">Open the UOP data catalog</a></p></noscript>
 </main>
 
 <div id="footer">
@@ -63,7 +63,7 @@ Copyright &copy;2022 Woods Hole Oceanographic Institution, All Rights Reserved.<
 (function () {
   var f = document.getElementById('uop-catalog-frame');
   // Pass any query string on this page (shared filter links) through to the catalog.
-  if (location.search) f.src = 'index.html' + location.search;
+  if (location.search) f.src = 'catalog_mechanics.html' + location.search;
   // Grow the frame to fit the catalog so the page scrolls, not the frame.
   function fit() {
     try {
