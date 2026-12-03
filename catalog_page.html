@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="/css/uop_index.css" />
+<link rel="stylesheet" href="/css/uop.css" />
+<link rel="stylesheet" href="/css/uop_refresh_bold.css" />
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<meta name="description" content="Search the Upper Ocean Processes Group's projects and datasets at the Woods Hole Oceanographic Institution">
+<title>UOP : All Projects : Data Catalog</title>
+<style>
+  /* Only the catalog frame is styled here. The header and footer use the site CSS above. */
+  #uop-catalog-frame-wrap { max-width: 1400px; margin: 0 auto; padding: 12px 16px; box-sizing: border-box; }
+  #uop-catalog-frame { display: block; width: 100%; height: 1000px; border: 0; background: #fff; }
+</style>
+</head>
+
+<body>
+
+<div id="wrapper">
+<div id="header" data-preview-a11y-nav="true">
+<div id="banner_background-nonav">
+<div class="uop-a11y-banner-topline">Woods Hole Oceanographic Institution</div>
+<div id="banner-nonav">
+<div class="uop-a11y-banner-body">
+<div class="uop-a11y-banner-mark"><img src="/images/Background copy.png" alt="Upper Ocean Processes Group mark" /></div>
+<div class="uop-a11y-banner-copy"><h1 class="uop-a11y-banner-title">Upper Ocean Processes Group</h1></div>
+</div>
+</div> <!-- endbanner-nonav -->
+</div> <!-- endbanner_background -->
+<div class="uop-a11y-sitebar uop-preview-a11y-nav">
+<button class="uop-a11y-menu" type="button" aria-expanded="false" aria-controls="uop-a11y-topnav">Menu</button>
+<nav class="uop-a11y-topnav" id="uop-a11y-topnav" aria-label="Primary site">
+<div class="navButts"><a href="/index.html">UOP Home</a></div>
+<div class="navButts"><a href="/currentprojects/currentprojects.html">Current Projects</a></div>
+<div class="navViz"><a href="/projects/projects.html">All Projects</a></div>
+<div class="navButts"><a href="/ReferenceDataSets/index.html">Reference Data Sets</a></div>
+<div class="navButts"><a href="/UOPinstruments/UOPinstruments.html">ASIMET</a></div>
+<div class="navButts"><a href="/techdocs/techdoc.html">Technical Documents</a></div>
+<div class="navButts"><a href="/staff.html">Staff</a></div>
+</nav>
+</div>
+</div> <!-- endheader -->
+
+<main id="uop-catalog-frame-wrap">
+  <!-- The catalog lives in an iframe so none of the site stylesheets above can reach it.
+       Point src at the deployed catalog page (index.html in the catalog folder). -->
+  <iframe id="uop-catalog-frame" src="index.html" title="UOP project and dataset catalog"></iframe>
+  <noscript><p><a href="index.html">Open the UOP data catalog</a></p></noscript>
+</main>
+
+<div id="footer">
+<p id="f3text"><a href="https://www.whoi.edu/what-we-do/understand/departments-centers-labs/po/?pid=7147">
+Physical Oceanography Department</a>  |
+<a href="/contact.html">Contact Us</a>  |
+Copyright &copy;2022 Woods Hole Oceanographic Institution, All Rights Reserved.</p>
+</div> <!-- end footer -->
+</div>	<!-- end wrapper -->
+
+<script src="/js/uop_bold_nav.js"></script>
+<script>
+(function () {
+  var f = document.getElementById('uop-catalog-frame');
+  // Pass any query string on this page (shared filter links) through to the catalog.
+  if (location.search) f.src = 'index.html' + location.search;
+  // Grow the frame to fit the catalog so the page scrolls, not the frame.
+  function fit() {
+    try {
+      var d = f.contentDocument; if (!d || !d.documentElement) return;
+      var h = Math.max(d.documentElement.scrollHeight, d.body ? d.body.scrollHeight : 0);
+      if (h && Math.abs(h - f.offsetHeight) > 1) f.style.height = h + 'px';
+    } catch (e) { /* cross-origin: leave the default height */ }
+  }
+  f.addEventListener('load', function () {
+    fit();
+    try {
+      var d = f.contentDocument;
+      if (window.ResizeObserver) new ResizeObserver(fit).observe(d.documentElement);
+      if (d.body && window.ResizeObserver) new ResizeObserver(fit).observe(d.body);
+    } catch (e) {}
+    setInterval(fit, 1000); // backstop for content the observers miss
+  });
+  window.addEventListener('resize', fit);
+})();
+</script>
+</body>
+</html>
