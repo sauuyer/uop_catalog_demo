@@ -434,7 +434,7 @@
         location: p.location, startMs: p.time_start ? Date.parse(p.time_start) : null,
         ongoing: !!p.status && !['archived', 'completed', 'complete', 'ended', 'finished'].includes(String(p.status).toLowerCase()),
         endMs: (!p.time_end || (p.status && !['archived', 'completed', 'complete', 'ended', 'finished'].includes(String(p.status).toLowerCase()))) ? NOW : Date.parse(p.time_end),
-        links: p.links || [], color: PALETTE[i % PALETTE.length], datasets: []
+        links: p.links || [], project_url: p.project_url || null, color: PALETTE[i % PALETTE.length], datasets: []
       }));
       const byId = Object.fromEntries(projects.map(p => [p.id, p]));
       (cat.projects || []).forEach(rawP => {
@@ -735,7 +735,7 @@
         <details class="uc-more"><summary>Show ${matching.length} dataset${matching.length === 1 ? '' : 's'}</summary>
           <div class="uc-scroll"><table class="uc-vars"><thead><tr><th>Dataset</th><th>Variables</th><th>Period</th><th>Depth</th><th>Sampling</th></tr></thead><tbody>${rows}</tbody></table></div>
         </details>
-        <div class="uc-actions"><button class="uc-btn" data-viewproject="${esc(p.id)}">Open ${matching.length} dataset${matching.length === 1 ? '' : 's'} as cards</button>${links}</div>
+        <div class="uc-actions"><button class="uc-btn" data-viewproject="${esc(p.id)}">Open ${matching.length} dataset${matching.length === 1 ? '' : 's'} as cards</button>${p.project_url ? `<a class="uc-btn uc-ghost" href="${esc(p.project_url)}" target="_blank" rel="noopener">Project page</a>` : ''}${links}</div>
       </article>`;
     }
     function emptyState() {
