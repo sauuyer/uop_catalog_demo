@@ -13,8 +13,11 @@ NetCDFs do not carry (region, project summary, project status) get yellow
 "manual" columns. Re-running the script keeps whatever you
 typed in those columns (matched on dataset_id / project_id).
 
-Usage:
-    python3 build_catalog_sheets.py --root ./processed_uop_netcdfs --out ./catalog_sheets
+Usage (from repo root):
+    python3 projects/catalog/scripts/build_catalog_sheets.py
+
+Usage (from projects/catalog/):
+    python3 scripts/build_catalog_sheets.py
 
 Requires: netCDF4, numpy, openpyxl
 """
@@ -459,9 +462,10 @@ def write_workbook(path, columns, rows, manual_cols, sheet_name):
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawTextHelpFormatter)
-    ap.add_argument("--root", default="processed_uop_netcdfs",
+    _here = Path(__file__).resolve().parent
+    ap.add_argument("--root", default=str(_here.parents[2] / "processed_uop_netcdfs"),
                     help="folder holding <project>/netCDF/*.nc")
-    ap.add_argument("--out", default="catalog_sheets",
+    ap.add_argument("--out", default=str(_here.parent / "catalog_sheets"),
                     help="output folder for the two .xlsx files")
     ap.add_argument("--no-checksum", action="store_true",
                     help="skip SHA-256 (faster for quick checks)")

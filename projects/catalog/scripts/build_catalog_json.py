@@ -11,8 +11,11 @@ Structure (same shape as the earlier datasets.json: projects -> datasets):
 
     { "catalog": {...}, "projects": [ { ..., "datasets": [ {...}, ... ] } ] }
 
-Usage:
-    python3 build_catalog_json.py --sheets ./catalog_sheets --out ./catalog.json
+Usage (from repo root):
+    python3 projects/catalog/scripts/build_catalog_json.py
+
+Usage (from projects/catalog/):
+    python3 scripts/build_catalog_json.py
 
 Requires: openpyxl
 """
@@ -240,8 +243,9 @@ def build_project(p, dataset_rows):
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawTextHelpFormatter)
-    ap.add_argument("--sheets", default="catalog_sheets")
-    ap.add_argument("--out", default="catalog.json")
+    _here = Path(__file__).resolve().parent
+    ap.add_argument("--sheets", default=str(_here.parent / "catalog_sheets"))
+    ap.add_argument("--out", default=str(_here.parent / "catalog.json"))
     args = ap.parse_args()
 
     sheets = Path(args.sheets)
