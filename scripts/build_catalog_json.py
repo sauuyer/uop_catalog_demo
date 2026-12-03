@@ -183,6 +183,7 @@ def build_dataset(r, project):
         "conventions": r["conventions"],
         "standard_name_vocabulary": r["standard_name_vocabulary"],
         "record_updated": r["record_updated"],
+        "data_access_url": r.get("dataset_url"),
         "file": {
             "name": r["file_name"],
             "relative_path": r["relative_path"],
@@ -224,6 +225,7 @@ def build_project(p, dataset_rows):
         "publishers": split_list(p["publishers"]),
         "licenses": split_list(p["licenses"]),
         "n_datasets": len(datasets),
+        "project_url": p.get("project_url"),
         "links": [],
         "datasets": datasets,
     })

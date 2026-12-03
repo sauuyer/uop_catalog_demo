@@ -3,7 +3,7 @@
     "id": "uop_catalog",
     "title": "Upper Ocean Processes (UOP) Data Catalog",
     "description": "Catalog of UOP projects and datasets, built from the metadata inside the processed NetCDF files.",
-    "generated_utc": "2026-12-03T22:19:29Z",
+    "generated_utc": "2026-12-03T22:44:59Z",
     "schema_version": "2.0.0",
     "n_projects": 9,
     "n_datasets": 50
@@ -53,6 +53,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 3,
+      "project_url": "https://uop.whoi.edu/projects/asrex91/asrex91.html",
       "links": [],
       "datasets": [
         {
@@ -180,6 +181,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:26:00Z",
+          "data_access_url": "https://uop.whoi.edu/projects/asrex91/asrex91met.html",
           "file": {
             "name": "asrex91met.nc",
             "relative_path": "processed_uop_netcdfs/ASREX91/netCDF/asrex91met.nc",
@@ -268,6 +270,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-04T21:54:23Z",
+          "data_access_url": "https://uop.whoi.edu/projects/asrex91/asrex91temp.html",
           "file": {
             "name": "asrex91temp.nc",
             "relative_path": "processed_uop_netcdfs/ASREX91/netCDF/asrex91temp.nc",
@@ -356,6 +359,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:41:14Z",
+          "data_access_url": "https://uop.whoi.edu/projects/asrex91/asrex91vel.html",
           "file": {
             "name": "asrex91vel.nc",
             "relative_path": "processed_uop_netcdfs/ASREX91/netCDF/asrex91vel.nc",
@@ -413,6 +417,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 3,
+      "project_url": "https://uop.whoi.edu/projects/asrex93/asrex93.html",
       "links": [],
       "datasets": [
         {
@@ -540,6 +545,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:25:43Z",
+          "data_access_url": "https://uop.whoi.edu/projects/asrex93/asrex93met.html",
           "file": {
             "name": "asrex93met.nc",
             "relative_path": "processed_uop_netcdfs/ASREX93/netCDF/asrex93met.nc",
@@ -637,6 +643,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:16:32Z",
+          "data_access_url": "https://uop.whoi.edu/projects/asrex93/asrex93temp.html",
           "file": {
             "name": "asrex93temp.nc",
             "relative_path": "processed_uop_netcdfs/ASREX93/netCDF/asrex93temp.nc",
@@ -729,6 +736,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:34:40Z",
+          "data_access_url": "https://uop.whoi.edu/projects/asrex93/asrex93vel.html",
           "file": {
             "name": "asrex93vel.nc",
             "relative_path": "processed_uop_netcdfs/ASREX93/netCDF/asrex93vel.nc",
@@ -787,6 +795,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 5,
+      "project_url": "https://uop.whoi.edu/projects/arabiansea/arabiansea.html",
       "links": [],
       "datasets": [
         {
@@ -942,6 +951,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:46:39Z",
+          "data_access_url": "https://uop.whoi.edu/projects/arabiansea/arabianseamet.html",
           "file": {
             "name": "arabianseaflux_1hr.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseaflux_1hr.nc",
@@ -1076,6 +1086,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:47:00Z",
+          "data_access_url": "https://uop.whoi.edu/projects/arabiansea/arabianseamet.html",
           "file": {
             "name": "arabianseamet.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseamet.nc",
@@ -1162,6 +1173,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:48:03Z",
+          "data_access_url": "https://uop.whoi.edu/projects/arabiansea/arabianseasal.html",
           "file": {
             "name": "arabianseasal.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseasal.nc",
@@ -1273,6 +1285,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-05T21:28:18Z",
+          "data_access_url": "https://uop.whoi.edu/projects/arabiansea/arabianseatemp.html",
           "file": {
             "name": "arabianseatemp.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseatemp.nc",
@@ -1369,6 +1382,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:46:18Z",
+          "data_access_url": "https://uop.whoi.edu/projects/arabiansea/arabianseavel.html",
           "file": {
             "name": "arabianseavel.nc",
             "relative_path": "processed_uop_netcdfs/Arabian Sea/netCDF/arabianseavel.nc",
@@ -1430,6 +1444,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 9,
+      "project_url": "https://uop.whoi.edu/projects/biowatt/biowatt.html",
       "links": [],
       "datasets": [
         {
@@ -1557,6 +1572,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:26:39Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowattmet.html",
           "file": {
             "name": "biowatt1met.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt1met.nc",
@@ -1641,6 +1657,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-06T22:09:02Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowatttemp.html",
           "file": {
             "name": "biowatt1temp.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt1temp.nc",
@@ -1732,6 +1749,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-19T19:29:54Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowattvel.html",
           "file": {
             "name": "biowatt1vel.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt1vel.nc",
@@ -1866,6 +1884,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-20T21:28:15Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowattmet.html",
           "file": {
             "name": "biowatt2met.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt2met.nc",
@@ -1951,6 +1970,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-20T21:30:17Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowatttemp.html",
           "file": {
             "name": "biowatt2temp.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt2temp.nc",
@@ -2043,6 +2063,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-20T21:31:50Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowattvel.html",
           "file": {
             "name": "biowatt2vel.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt2vel.nc",
@@ -2177,6 +2198,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:26:23Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowattmet.html",
           "file": {
             "name": "biowatt3met.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt3met.nc",
@@ -2262,6 +2284,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T21:03:38Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowatttemp.html",
           "file": {
             "name": "biowatt3temp.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt3temp.nc",
@@ -2354,6 +2377,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:29:06Z",
+          "data_access_url": "https://uop.whoi.edu/projects/biowatt/biowattvel.html",
           "file": {
             "name": "biowatt3vel.nc",
             "relative_path": "processed_uop_netcdfs/Biowatt/netCDF/biowatt3vel.nc",
@@ -2415,6 +2439,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 6,
+      "project_url": "https://uop.whoi.edu/projects/cblast/cblast.html",
       "links": [],
       "datasets": [
         {
@@ -2570,6 +2595,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:54:14Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cblast/data.html",
           "file": {
             "name": "cb_iop_A_flux.nc",
             "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_A_flux.nc",
@@ -2718,6 +2744,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:54:53Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cblast/data.html",
           "file": {
             "name": "cb_iop_A_met.nc",
             "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_A_met.nc",
@@ -2880,6 +2907,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:19:22Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cblast/data.html",
           "file": {
             "name": "cb_iop_E_flux.nc",
             "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_E_flux.nc",
@@ -3028,6 +3056,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:18:26Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cblast/data.html",
           "file": {
             "name": "cb_iop_E_met.nc",
             "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_E_met.nc",
@@ -3190,6 +3219,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:19:06Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cblast/data.html",
           "file": {
             "name": "cb_iop_F_flux.nc",
             "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_F_flux.nc",
@@ -3338,6 +3368,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:18:43Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cblast/data.html",
           "file": {
             "name": "cb_iop_F_met.nc",
             "relative_path": "processed_uop_netcdfs/CBLAST/netCDF/cb_iop_F_met.nc",
@@ -3408,6 +3439,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 13,
+      "project_url": "https://uop.whoi.edu/projects/cmo/cmo.html",
       "links": [],
       "datasets": [
         {
@@ -3491,6 +3523,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:30:47Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmosal.html",
           "file": {
             "name": "cmoalongsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoalongsal.nc",
@@ -3582,6 +3615,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-03T21:34:34Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmotemp.html",
           "file": {
             "name": "cmoalongtemp.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoalongtemp.nc",
@@ -3684,6 +3718,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:34:19Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmovel.html",
           "file": {
             "name": "cmoalongvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoalongvel.nc",
@@ -3818,6 +3853,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:57:45Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmomet.html",
           "file": {
             "name": "cmocentmet.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocentmet.nc",
@@ -3911,6 +3947,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:32:43Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmosal.html",
           "file": {
             "name": "cmocentsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocentsal.nc",
@@ -4009,6 +4046,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-03T21:35:26Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmotemp.html",
           "file": {
             "name": "cmocenttemp.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocenttemp.nc",
@@ -4117,6 +4155,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:33:07Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmovel.html",
           "file": {
             "name": "cmocentvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmocentvel.nc",
@@ -4206,6 +4245,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:32:01Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmosal.html",
           "file": {
             "name": "cmoinsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoinsal.nc",
@@ -4297,6 +4337,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-03T21:34:49Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmotemp.html",
           "file": {
             "name": "cmointemp.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmointemp.nc",
@@ -4400,6 +4441,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:33:31Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmovel.html",
           "file": {
             "name": "cmoinvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoinvel.nc",
@@ -4491,6 +4533,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:31:24Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmosal.html",
           "file": {
             "name": "cmooffsal.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmooffsal.nc",
@@ -4584,6 +4627,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-03T21:35:07Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmotemp.html",
           "file": {
             "name": "cmoofftemp.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmoofftemp.nc",
@@ -4687,6 +4731,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:27:07Z",
+          "data_access_url": "https://uop.whoi.edu/projects/cmo/cmovel.html",
           "file": {
             "name": "cmooffvel.nc",
             "relative_path": "processed_uop_netcdfs/CMO/netCDF/cmooffvel.nc",
@@ -4742,6 +4787,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 3,
+      "project_url": "https://uop.whoi.edu/projects/mlml89/mlml89.html",
       "links": [],
       "datasets": [
         {
@@ -4869,6 +4915,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:17:19Z",
+          "data_access_url": "https://uop.whoi.edu/projects/mlml89/mlml89met.html",
           "file": {
             "name": "mlml89met.nc",
             "relative_path": "processed_uop_netcdfs/MLML89/netCDF/mlml89met.nc",
@@ -4962,6 +5009,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:14:06Z",
+          "data_access_url": "https://uop.whoi.edu/projects/mlml89/mlml89temp.html",
           "file": {
             "name": "mlml89temp.nc",
             "relative_path": "processed_uop_netcdfs/MLML89/netCDF/mlml89temp.nc",
@@ -5053,6 +5101,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:17:34Z",
+          "data_access_url": "https://uop.whoi.edu/projects/mlml89/mlml89vel.html",
           "file": {
             "name": "mlml89vel.nc",
             "relative_path": "processed_uop_netcdfs/MLML89/netCDF/mlml89vel.nc",
@@ -5110,6 +5159,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 3,
+      "project_url": "https://uop.whoi.edu/projects/mlml91/mlml91.html",
       "links": [],
       "datasets": [
         {
@@ -5237,6 +5287,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T19:16:59Z",
+          "data_access_url": "https://uop.whoi.edu/projects/mlml91/mlml91met.html",
           "file": {
             "name": "mlml91met.nc",
             "relative_path": "processed_uop_netcdfs/MLML91/netCDF/mlml91met.nc",
@@ -5330,6 +5381,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T21:21:32Z",
+          "data_access_url": "https://uop.whoi.edu/projects/mlml91/mlml91temp.html",
           "file": {
             "name": "mlml91temp.nc",
             "relative_path": "processed_uop_netcdfs/MLML91/netCDF/mlml91temp.nc",
@@ -5434,6 +5486,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T21:21:49Z",
+          "data_access_url": "https://uop.whoi.edu/projects/mlml91/mlml91vel.html",
           "file": {
             "name": "mlml91vel.nc",
             "relative_path": "processed_uop_netcdfs/MLML91/netCDF/mlml91vel.nc",
@@ -5492,6 +5545,7 @@
         "CC BY-NC 4.0"
       ],
       "n_datasets": 5,
+      "project_url": "https://uop.whoi.edu/projects/coare/coare.html",
       "links": [],
       "datasets": [
         {
@@ -5647,6 +5701,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-24T21:21:07Z",
+          "data_access_url": "https://uop.whoi.edu/projects/coare/coaremet.html",
           "file": {
             "name": "coareflux_1hr.nc",
             "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coareflux_1hr.nc",
@@ -5781,6 +5836,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:29:58Z",
+          "data_access_url": "https://uop.whoi.edu/projects/coare/coaremet.html",
           "file": {
             "name": "coaremet.nc",
             "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coaremet.nc",
@@ -5873,6 +5929,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:30:13Z",
+          "data_access_url": "https://uop.whoi.edu/projects/coare/coaresal.html",
           "file": {
             "name": "coaresal.nc",
             "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coaresal.nc",
@@ -5989,6 +6046,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-06T21:54:01Z",
+          "data_access_url": "https://uop.whoi.edu/projects/coare/coaretemp.html",
           "file": {
             "name": "coaretemp.nc",
             "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coaretemp.nc",
@@ -6098,6 +6156,7 @@
           "conventions": "CF-1.9",
           "standard_name_vocabulary": "CF Standard Name Table v93",
           "record_updated": "2026-11-23T20:29:23Z",
+          "data_access_url": "https://uop.whoi.edu/projects/coare/coarevel.html",
           "file": {
             "name": "coarevel.nc",
             "relative_path": "processed_uop_netcdfs/TOGA COARE/netCDF/coarevel.nc",

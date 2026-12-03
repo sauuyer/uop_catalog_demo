@@ -37,8 +37,8 @@ from openpyxl.utils import get_column_letter
 # --------------------------------------------------------------------------
 
 # Columns the NetCDFs cannot supply. Filled by hand, preserved across re-runs.
-DATASET_MANUAL = []
-PROJECT_MANUAL = ["region", "project_summary", "project_status"]
+DATASET_MANUAL = ["dataset_url"]
+PROJECT_MANUAL = ["region", "project_summary", "project_status", "project_url"]
 
 DATASET_COLUMNS = [
     # identity

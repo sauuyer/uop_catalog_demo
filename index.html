@@ -430,7 +430,7 @@
     function prepare(cat) {
       meta = cat.catalog || {};
       projects = (cat.projects || []).map((p, i) => ({
-        id: p.id, title: p.title, short: p.acronym || p.title.replace(/\s+(mixed layer dynamics\s+)?(experiment|study|program|project)$/i, ''), status: p.status, summary: p.summary, region: p.region,
+        id: p.id, title: p.title, short: p.acronym || ((p.title.match(/\(([^()]{2,30})\)\s*$/) || [])[1]) || p.title.replace(/\s+(mixed layer dynamics\s+)?(experiment|study|program|project)$/i, ''), status: p.status, summary: p.summary, region: p.region,
         location: p.location, startMs: p.time_start ? Date.parse(p.time_start) : null,
         ongoing: !!p.status && !['archived', 'completed', 'complete', 'ended', 'finished'].includes(String(p.status).toLowerCase()),
         endMs: (!p.time_end || (p.status && !['archived', 'completed', 'complete', 'ended', 'finished'].includes(String(p.status).toLowerCase()))) ? NOW : Date.parse(p.time_end),
@@ -692,7 +692,8 @@
     function cardDataset(d) {
       const p = d.project, g = d.granularity || {};
       const rows = (d.variable_details || []).map(v => `<tr><td>${esc(v.long_name)}</td><td>${esc(v.standard_name || '—')}</td><td>${esc(v.units || '—')}</td><td>${esc(v.code)}</td></tr>`).join('');
-      const links = (d.links || []).map(l => `<a class="uc-btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
+      const links = (d.links || []).map(l => `<a class="uc-btn uc-ghost" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
+      const accessBtn = d.data_access_url ? `<a class="uc-btn" href="${esc(d.data_access_url)}" target="_blank" rel="noopener">Access data</a>` : '';
       return `<article class="uc-card" style="--pc:${p.color}">
         <button class="uc-ptag" data-project="${esc(p.id)}" title="Show only this project"><span class="uc-dot" style="background:${p.color};margin:0"></span>${esc(p.short)}</button>${p.status ? `<span class="uc-badge">${esc(cap(p.status))}</span>` : ''}
         <h3>${esc(d.title)}</h3>
@@ -710,7 +711,7 @@
           ${d.region ? `<p class="uc-fileline">Region: ${esc(d.region)}</p>` : ''}
           ${d.file ? `<p class="uc-fileline">File: ${esc(d.file.name)} · ${esc(d.file.format || '')}${d.file.size_bytes ? ' · ' + esc(fileSize(d.file.size_bytes)) : ''}</p>` : ''}
         </details>
-        ${links ? `<div class="uc-actions">${links}</div>` : ''}
+        ${(accessBtn || links) ? `<div class="uc-actions">${accessBtn}${links}</div>` : ''}
       </article>`;
     }
     function cardProject(p, matching) {
