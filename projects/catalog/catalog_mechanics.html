@@ -17,7 +17,9 @@
     #uop-catalog .uc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     #uop-catalog [hidden] { display: none !important; }
 
-    #uop-catalog .uc-search input { width: 100%; padding: 11px 14px; font-size: 17px; border: 2px solid var(--line); border-radius: 2px; background: #fff; }
+    #uop-catalog .uc-search { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+    #uop-catalog .uc-search input { flex: 1 1 260px; min-width: 0; width: auto; padding: 11px 14px; font-size: 17px; border: 2px solid var(--line); border-radius: 2px; background: #fff; }
+    #uop-catalog .uc-search select { flex: 0 0 auto; padding: 0 12px; font-size: 15px; border: 2px solid var(--line); border-radius: 2px; background: #fff; color: var(--ink); min-height: 44px; }
     #uop-catalog .uc-search input:focus { border-color: var(--accent); outline: none; }
     #uop-catalog .uc-hint { margin: 6px 2px 0; font-size: 13px; color: var(--muted); }
 
@@ -154,6 +156,8 @@
     <form class="uc-search" role="search" onsubmit="return false">
       <label class="uc-sr" for="uc-q">Search datasets</label>
       <input id="uc-q" type="search" autocomplete="off" placeholder="Search across UOP projects and datasets" />
+      <label class="uc-sr" for="uc-qmode">Match</label>
+      <select id="uc-qmode"><option value="all">all words</option><option value="any">any word</option></select>
     </form>
 
     <div class="uc-layout" id="uc-app" hidden>
@@ -309,7 +313,7 @@
     /* =====================================================================
        State
        ===================================================================== */
-    const fresh = () => ({ q: '', projects: new Set(), vars: new Set(), mode: 'any', from: '', to: '',
+    const fresh = () => ({ q: '', qm: 'all', projects: new Set(), vars: new Set(), mode: 'any', from: '', to: '',
       s: '', n: '', w: '', e: '', dmin: '', dmax: '', sort: 'match', tab: 'projects', view: 'map' });
     const state = fresh();
     let projects = [], datasets = [], varInfo = new Map(), meta = {}, years = [0, 0];
@@ -322,7 +326,7 @@
 
     function readUrl() {
       const p = new URLSearchParams(location.search), sp = k => (p.get(k) || '').split('|').filter(Boolean);
-      state.q = p.get('q') || '';
+      state.q = p.get('q') || ''; state.qm = p.get('qm') === 'any' ? 'any' : 'all';
       sp('project').forEach(x => state.projects.add(x)); sp('var').forEach(x => state.vars.add(x));
       state.mode = p.get('mode') === 'all' ? 'all' : 'any';
       state.from = parseYm(p.get('from')) ? p.get('from') : ''; state.to = parseYm(p.get('to')) ? p.get('to') : '';
@@ -333,7 +337,7 @@
     }
     function writeUrl() {
       const p = new URLSearchParams();
-      if (state.q) p.set('q', state.q);
+      if (state.q) { p.set('q', state.q); if (state.qm === 'any') p.set('qm', 'any'); }
       if (state.projects.size) p.set('project', [...state.projects].join('|'));
       if (state.vars.size) { p.set('var', [...state.vars].join('|')); if (state.mode === 'all') p.set('mode', 'all'); }
       if (state.from) p.set('from', state.from); if (state.to) p.set('to', state.to);
@@ -353,6 +357,31 @@
     const tokenize = t => (String(t || '').toLowerCase().match(/[a-z0-9]+/g) || []);
     const stem = w => (w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y'
       : w.length > 3 && w.endsWith('s') && !/(ss|us|is)$/.test(w) ? w.slice(0, -1) : w);
+
+    // Words that carry no meaning in a search ("the", "of", "data" …) are ignored.
+    const STOP = new Set('a an the of in on at to for from with without and or by is are was be as it its this that these those into via vs data dataset datasets'.split(' '));
+    // Shorthand and alternative names scientists use -> words that actually appear in the catalog.
+    // Each entry is OR-ed with what was typed, and exact matches still rank first.
+    const SYN_RAW = {
+      'sst': ['sea temperature'], 'sea surface temperature': ['sea temperature'], 'sea surface temp': ['sea temperature'],
+      'surface temperature': ['sea temperature'], 'ocean temperature': ['sea temperature'], 'water temperature': ['sea temperature'],
+      'skin temperature': ['skin'], 'airt': ['air temperature'],
+      'salt': ['salinity'], 'sss': ['salinity'], 'sea surface salinity': ['salinity'], 'conductivity': ['salinity'], 'ctd': ['salinity'],
+      'solar': ['shortwave'], 'solar radiation': ['shortwave'], 'insolation': ['shortwave'], 'sunlight': ['shortwave'], 'pyranometer': ['shortwave'],
+      'infrared': ['longwave'], 'pyrgeometer': ['longwave'],
+      'evaporation': ['latent heat flux'], 'evap': ['latent heat flux'], 'turbulent flux': ['latent heat flux', 'sensible heat flux'],
+      'momentum flux': ['wind stress'], 'heat budget': ['heat flux'],
+      'windspeed': ['wind'], 'wind speed': ['wind'], 'wind spd': ['wind'], 'wspd': ['wind'], 'wind velocity': ['wind'], 'wind direction': ['wind'], 'wdir': ['wind'],
+      'zonal wind': ['eastward wind'], 'u wind': ['eastward wind'], 'uwnd': ['eastward wind'], 'zonal': ['eastward'],
+      'meridional wind': ['northward wind'], 'v wind': ['northward wind'], 'vwnd': ['northward wind'], 'meridional': ['northward'],
+      'rh': ['relative humidity'], 'dew point': ['humidity'], 'dewpoint': ['humidity'],
+      'slp': ['pressure'], 'sea level pressure': ['pressure'], 'bp': ['pressure'], 'atmospheric pressure': ['pressure'],
+      'weather': ['meteorology', 'meteorological'], 'met': ['meteorology', 'meteorological'], 'meteo': ['meteorology', 'meteorological'], 'atmospheric': ['meteorology'],
+      'current meter': ['velocity'], 'uv': ['velocity'], 'mld': ['mixed layer'], 'mixed layer depth': ['mixed layer'],
+      'indian ocean': ['arabian sea'], 'north indian ocean': ['arabian sea'], 'equatorial': ['tropical'], 'equator': ['tropical'],
+      'hourly': ['hour'], 'daily': ['day']
+    };
+    const SYN = new Map(Object.entries(SYN_RAW).map(([k, v]) => [tokenize(k).map(stem).join(' '), v]));
     function lev(a, b, max) {            // Damerau–Levenshtein with early exit
       if (Math.abs(a.length - b.length) > max) return max + 1;
       let prev2 = null, prev = Array.from({ length: b.length + 1 }, (_, j) => j);
@@ -382,7 +411,7 @@
         // strongest evidence: the dataset's own title, variables, file name and project name
         addWords([d.title, label(d), p.short, ...d._vars].join(' '), 0, i);
         // other descriptive fields
-        addWords([(d.keywords || []).join(' '), d.summary, d.region, p.title, p.region, d.groups.join(' ')].join(' '), .05, i);
+        addWords([(d.keywords || []).join(' '), (d.granularity || {}).temporal_resolution, d.summary, d.region, p.title, p.region, d.groups.join(' ')].join(' '), .05, i);
         // project text only matters a little
         addWords(p.summary || '', .3, i);
       });
@@ -395,7 +424,8 @@
       const s = stem(t), k = s.length <= 3 ? 0 : s.length <= 5 ? 1 : 2, out = new Map();
       vocab.forEach((dsMap, w) => {
         let sc = null;
-        if (w.startsWith(s)) sc = 0;
+        if (s.length <= 2) { if (w === s) sc = 0; }
+        else if (w.startsWith(s)) sc = 0;
         else if (s.length >= 4 && w.includes(s)) sc = .15;
         else if (k > 0) {
           const d1 = lev(s, w, k);
@@ -407,24 +437,69 @@
       });
       return out;
     }
-    function textMatches(q) {
-      const tokens = tokenize(q);
-      if (!tokens.length) return null;
+    // Break a query into terms: stop words and 1-letter words are dropped, known shorthand
+    // (e.g. "sst", "indian ocean") carries its alternatives, and "or" or "|" starts a new group.
+    function parseQuery(q) {
+      const words = tokenize(String(q || '').replace(/\|/g, ' or ')), groups = [[]];
+      words.forEach(w => { if (w === 'or') { if (groups[groups.length - 1].length) groups.push([]); } else groups[groups.length - 1].push(w); });
+      return groups.map(g => {
+        const terms = []; let i = 0;
+        while (i < g.length) {
+          let hit = null;
+          for (let n = Math.min(3, g.length - i); n >= 1 && !hit; n--) {
+            const alts = SYN.get(g.slice(i, i + n).map(stem).join(' '));
+            if (alts) hit = { words: g.slice(i, i + n), alts, n };
+          }
+          if (hit) { terms.push(hit); i += hit.n; continue; }
+          const w = g[i++];
+          if (STOP.has(w) || w.length < 2) continue;
+          terms.push({ words: [w], alts: [] });
+        }
+        return terms;
+      }).filter(g => g.length);
+    }
+    function andMaps(maps) {
       let acc = null;
-      for (const t of tokens) {
-        const m = tokenMatches(t);
+      for (const m of maps) {
         if (acc === null) acc = m;
-        else { const nx = new Map(); acc.forEach((s, i) => { if (m.has(i)) nx.set(i, (s + m.get(i)) / 2); }); acc = nx; }
+        else { const nx = new Map(); acc.forEach((sc, i) => { if (m.has(i)) nx.set(i, (sc + m.get(i)) / 2); }); acc = nx; }
       }
-      return acc;
+      return acc || new Map();
+    }
+    const termCache = new Map();
+    function termMatches(t) {
+      const key = t.words.join(' ') + '|' + t.alts.join(',');
+      if (termCache.has(key)) return termCache.get(key);
+      const out = new Map(andMaps(t.words.map(tokenMatches)));
+      t.alts.forEach(a => {
+        const m = andMaps(tokenize(a).map(tokenMatches));
+        m.forEach((sc, i) => { const v = sc + .08, cur = out.get(i); if (cur === undefined || v < cur) out.set(i, v); });
+      });
+      termCache.set(key, out); return out;
+    }
+    function textMatches(q, mode) {
+      const groups = parseQuery(q);
+      if (!groups.length) return null;
+      if (mode === 'any') {
+        // any word: datasets matching more of the words come first
+        const terms = groups.flat(), maps = terms.map(termMatches), count = new Map(), sum = new Map();
+        maps.forEach(m => m.forEach((sc, i) => { count.set(i, (count.get(i) || 0) + 1); sum.set(i, (sum.get(i) || 0) + sc); }));
+        const out = new Map(); count.forEach((c, i) => out.set(i, (terms.length - c) + sum.get(i) / c));
+        return out;
+      }
+      const out = new Map();
+      groups.forEach(g => andMaps(g.map(termMatches)).forEach((sc, i) => { const cur = out.get(i); if (cur === undefined || sc < cur) out.set(i, sc); }));
+      return out;
     }
     function didYouMean(q) {
       const out = [];
-      tokenize(q).forEach(t => {
-        if (/^(19|20)\d{2}$/.test(t) || tokenMatches(t).size) return;
-        const s = stem(t); let best = null, bd = 99;
-        vocab.forEach((_, w) => { const d = lev(s, w, 3); if (d < bd || (d === bd && best && w.length < best.length)) { bd = d; best = w; } });
-        if (best && bd <= Math.max(1, Math.floor(s.length / 3))) out.push([t, surface.get(best) || best]);
+      parseQuery(q).flat().forEach(t => {
+        if (t.words.length !== 1 || t.alts.length) return;
+        const w0 = t.words[0];
+        if (/^(19|20)\d{2}$/.test(w0) || w0.length < 4 || termMatches(t).size) return;
+        const s = stem(w0); let best = null, bd = 99;
+        vocab.forEach((_, w) => { if (w.length < 4 || STOP.has(w)) return; const d = lev(s, w, 3); if (d < bd || (d === bd && best && w.length < best.length)) { bd = d; best = w; } });
+        if (best && bd <= Math.max(1, Math.floor(s.length / 3))) out.push([w0, surface.get(best) || best]);
       });
       return out;
     }
@@ -533,7 +608,7 @@
       return true;
     }
     function compute(st, withFacets) {
-      const tm = textMatches(st.q);
+      const tm = textMatches(st.q, st.qm);
       const base = tm === null ? datasets : datasets.filter(d => tm.has(d._i));
       const list = base.filter(d => passes(d, st));
       const byStart = (a, b) => (a.startMs ?? 0) - (b.startMs ?? 0);
@@ -760,8 +835,10 @@
       const kinds = activeKinds(state);
       const opts = kinds.map(k => { const st = structuredClone(state); clearKind(st, k); return [k, compute(st, false).list.length]; }).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
       const dym = state.q.trim() ? didYouMean(state.q) : [];
+      const anyN = state.qm === 'all' && parseQuery(state.q).flat().length > 1 ? compute({ ...structuredClone(state), qm: 'any' }, false).list.length : 0;
       return `<div class="uc-empty"><strong>No datasets match.</strong>
         ${dym.length ? `<p style="margin:8px 0 0">Did you mean ${dym.map(([from, to]) => `<button class="uc-link" data-replace="${esc(from)}|${esc(to)}">${esc(to)}</button>`).join(' and ')}?</p>` : ''}
+        ${anyN ? `<p style="margin:8px 0 0"><button class="uc-link" data-qmany>Match any of the words</button> → ${anyN} dataset${anyN === 1 ? '' : 's'}</p>` : ''}
         ${opts.length ? `<p style="margin:8px 0 0">Or relax one of these:</p><ul>${opts.map(([k, n]) => `<li><button class="uc-link" data-relax="${k}">Remove ${KIND_LABEL[k]}</button> → ${n} dataset${n === 1 ? '' : 's'}</li>`).join('')}</ul>` : ''}
         <p style="margin:10px 0 0"><button class="uc-btn" data-clearall>Clear search and filters</button></p></div>`;
     }
@@ -1057,7 +1134,7 @@
        ===================================================================== */
     const toggle = (set, v) => (set.has(v) ? set.delete(v) : set.add(v));
     function keepFocus(fn) { const id = document.activeElement && document.activeElement.id; fn(); if (id) { const el = document.getElementById(id); if (el) el.focus({ preventScroll: true }); } }
-    function clearAll() { Object.assign(state, { ...fresh(), sort: state.sort, tab: state.tab, view: state.view }); $('#uc-q').value = ''; }
+    function clearAll() { Object.assign(state, { ...fresh(), sort: state.sort, tab: state.tab, view: state.view }); $('#uc-q').value = ''; $('#uc-qmode').value = 'all'; }
     function startBoxMode() {
       if (!map || state.view !== 'map') return;
       boxMode = true; map.dragging.disable(); map.getContainer().style.cursor = 'crosshair';
@@ -1070,6 +1147,7 @@
     function bind() {
       let t, rz;
       $('#uc-q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; update(); }, 120); });
+      $('#uc-qmode').addEventListener('change', e => { state.qm = e.target.value === 'any' ? 'any' : 'all'; update(); });
       $('#uc-vfilter').addEventListener('input', e => { varFilter = e.target.value; update(); });
       $('#uc-sort').addEventListener('change', e => { state.sort = e.target.value; update(); });
       $('#uc-mode').addEventListener('change', e => { state.mode = e.target.value; update(); });
@@ -1093,7 +1171,7 @@
       });
       root.addEventListener('toggle', e => { const g = e.target.dataset && e.target.dataset.g; if (g) (e.target.open ? openGroups.add(g) : openGroups.delete(g)); }, true);
       root.addEventListener('click', e => {
-        const el = e.target.closest('[data-tab],[data-view],[data-project],[data-var],[data-remove],[data-clearall],[data-viewproject],[data-clamp],[data-relax],[data-replace]');
+        const el = e.target.closest('[data-tab],[data-view],[data-project],[data-var],[data-remove],[data-clearall],[data-viewproject],[data-clamp],[data-relax],[data-replace],[data-qmany]');
         if (!el) return;
         const d = el.dataset;
         if (d.tab) { state.tab = d.tab; update(); }
@@ -1102,6 +1180,7 @@
         else if (d.project) { state.projects = new Set([d.project]); update(); }
         else if (d.var) { toggle(state.vars, d.var); update(); }
         else if (d.clearall !== undefined) { clearAll(); update(); }
+        else if (d.qmany !== undefined) { state.qm = 'any'; $('#uc-qmode').value = 'any'; update(); }
         else if (d.relax) { clearKind(state, d.relax); if (d.relax === 'q') $('#uc-q').value = ''; update(); }
         else if (d.replace) { const [from, to] = d.replace.split('|'); state.q = state.q.replace(new RegExp(from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), to); $('#uc-q').value = state.q; update(); }
         else if (d.clamp) { const p = document.getElementById(d.clamp); p.classList.toggle('uc-open'); el.textContent = p.classList.contains('uc-open') ? 'Show less' : 'Read more'; }
@@ -1128,7 +1207,7 @@
         return;
       }
       readUrl();
-      $('#uc-q').value = state.q;
+      $('#uc-q').value = state.q; $('#uc-qmode').value = state.qm;
       $('#uc-from').min = idxToYm(0); $('#uc-from').max = idxToYm(tAxis.n - 1); $('#uc-to').min = idxToYm(0); $('#uc-to').max = idxToYm(tAxis.n - 1);
       $('#uc-app').hidden = false;
       buildSliders(); bind(); update();
