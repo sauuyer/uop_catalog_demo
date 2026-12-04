@@ -107,6 +107,11 @@
     #uop-catalog .uc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; align-items: center; }
     #uop-catalog .uc-fchip { background: var(--accent-soft); border: 1px solid transparent; border-radius: 2px; padding: 2px 6px 2px 11px; font-size: 13.5px; cursor: pointer; }
     #uop-catalog .uc-fchip:hover { border-color: var(--accent); }
+    #uop-catalog .uc-fhead { font-size: 13px; font-weight: 600; color: var(--ink); }
+    #uop-catalog .uc-fgroup { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 3px 8px; border: 1px solid var(--line); border-radius: 2px; background: #fff; }
+    #uop-catalog .uc-flabel { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+    #uop-catalog .uc-fop { font-size: 12px; font-style: italic; color: var(--muted); }
+    #uop-catalog .uc-fand { font-size: 12px; font-weight: 700; letter-spacing: .05em; color: var(--accent); }
     #uop-catalog .uc-toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
     #uop-catalog .uc-tabs { display: inline-flex; border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
     #uop-catalog .uc-tabs button { border: 0; background: #fff; padding: 6px 14px; cursor: pointer; }
@@ -640,19 +645,22 @@
       else if (kind === 'depth') st.dmin = st.dmax = '';
     }
     const KIND_LABEL = { q: 'the search words', project: 'the project filter', vars: 'the variable filter', time: 'the time period', area: 'the location', depth: 'the depth range' };
-    function chipList() {
-      const c = [];
-      state.projects.forEach(id => { const p = projects.find(x => x.id === id); if (p) c.push([`project:${id}`, `Project: ${p.short}`]); });
-      state.vars.forEach(k => c.push([`var:${k}`, `Has: ${varInfo.has(k) ? varInfo.get(k).label : k}`]));
-      if (timeActive(state)) c.push(['time', `Period: ${ymLabel(state.from) || 'start'} – ${ymLabel(state.to) || 'end'}`]);
+    // Active filters as groups. Inside a group the chips are alternatives ("or", or "and" when the
+    // variable filter is set to all); a dataset has to satisfy every group ("AND").
+    function chipGroups() {
+      const g = [];
+      if (state.q.trim()) g.push({ label: 'Search', op: '', chips: [['q', `“${state.q.trim()}”${state.qm === 'any' ? ' (any word)' : ''}`]] });
+      if (state.projects.size) g.push({ label: 'Project', op: 'or', chips: [...state.projects].map(id => { const p = projects.find(x => x.id === id); return p ? [`project:${id}`, p.short] : null; }).filter(Boolean) });
+      if (state.vars.size) g.push({ label: 'Has', op: state.mode === 'all' ? 'and' : 'or', chips: [...state.vars].map(k => [`var:${k}`, varInfo.has(k) ? varInfo.get(k).label : k]) });
+      if (timeActive(state)) g.push({ label: 'Period', op: '', chips: [['time', `${ymLabel(state.from) || 'start'} – ${ymLabel(state.to) || 'end'}`]] });
       if (areaActive(state)) {
         const p = [];
         if (isNum(state.s) || isNum(state.n)) p.push(`${isNum(state.s) ? state.s : '−90'}° to ${isNum(state.n) ? state.n : '90'}° N`);
         if (isNum(state.w) || isNum(state.e)) p.push(`${isNum(state.w) ? state.w : '−180'}° to ${isNum(state.e) ? state.e : '180'}° E`);
-        c.push(['area', 'Area: ' + p.join(', ')]);
+        g.push({ label: 'Area', op: '', chips: [['area', p.join(', ')]] });
       }
-      if (depthActive(state)) c.push(['depth', `Depth: ${state.dmin || 0}–${state.dmax || depthMax + '+'} m`]);
-      return c;
+      if (depthActive(state)) g.push({ label: 'Depth', op: '', chips: [['depth', `${state.dmin || 0}–${state.dmax || depthMax + '+'} m`]] });
+      return g.filter(x => x.chips.length);
     }
 
     /* =====================================================================
@@ -1103,9 +1111,12 @@
     function update() {
       const res = lastRes = compute(state, true);
       writeUrl(); renderFacets(res);
-      const chips = chipList(), kinds = activeKinds(state);
+      const groups = chipGroups(), kinds = activeKinds(state);
       $('#uc-reset-top').setAttribute('aria-disabled', String(!kinds.filter(k => k !== 'q').length));
-      $('#uc-active').innerHTML = chips.map(([id, lab]) => `<button class="uc-fchip" data-remove="${esc(id)}" aria-label="Remove ${esc(lab)}">${esc(lab)} <b aria-hidden="true">×</b></button>`).join('')
+      const chipHtml = ([id, lab], label) => `<button class="uc-fchip" data-remove="${esc(id)}" aria-label="Remove ${esc(label)}: ${esc(lab)}">${esc(lab)} <b aria-hidden="true">×</b></button>`;
+      $('#uc-active').innerHTML = (groups.length ? '<span class="uc-fhead">Showing datasets that match</span>' : '')
+        + groups.map((g, i) => (i ? '<span class="uc-fand" title="A dataset has to match every group">AND</span>' : '')
+          + `<span class="uc-fgroup" role="group" aria-label="${esc(g.label)}"><span class="uc-flabel">${esc(g.label)}</span>${g.chips.map(c => chipHtml(c, g.label)).join(g.op ? `<span class="uc-fop">${g.op}</span>` : '')}</span>`).join('')
         + (kinds.length ? '<button class="uc-link" data-clearall>Clear all</button>' : '');
       $('#uc-sort').value = state.sort;
       $('#uc-from').value = state.from; $('#uc-to').value = state.to; $('#uc-dmin').value = state.dmin; $('#uc-dmax').value = state.dmax;
@@ -1182,7 +1193,7 @@
         else if (d.clamp) { const p = document.getElementById(d.clamp); p.classList.toggle('uc-open'); el.textContent = p.classList.contains('uc-open') ? 'Show less' : 'Read more'; }
         else if (d.remove) {
           const [kind, val] = d.remove.split(/:(.*)/s);
-          if (kind === 'project') state.projects.delete(val); else if (kind === 'var') state.vars.delete(val); else clearKind(state, kind);
+          if (kind === 'project') state.projects.delete(val); else if (kind === 'var') state.vars.delete(val); else { clearKind(state, kind); if (kind === 'q') $('#uc-q').value = ''; }
           update();
         }
       });
