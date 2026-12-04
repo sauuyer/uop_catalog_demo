@@ -17,9 +17,7 @@
     #uop-catalog .uc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     #uop-catalog [hidden] { display: none !important; }
 
-    #uop-catalog .uc-search { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
-    #uop-catalog .uc-search input { flex: 1 1 260px; min-width: 0; width: auto; padding: 11px 14px; font-size: 17px; border: 2px solid var(--line); border-radius: 2px; background: #fff; }
-    #uop-catalog .uc-search select { flex: 0 0 auto; padding: 0 12px; font-size: 15px; border: 2px solid var(--line); border-radius: 2px; background: #fff; color: var(--ink); min-height: 44px; }
+    #uop-catalog .uc-search input { width: 100%; padding: 11px 14px; font-size: 17px; border: 2px solid var(--line); border-radius: 2px; background: #fff; }
     #uop-catalog .uc-search input:focus { border-color: var(--accent); outline: none; }
     #uop-catalog .uc-hint { margin: 6px 2px 0; font-size: 13px; color: var(--muted); }
 
@@ -156,8 +154,7 @@
     <form class="uc-search" role="search" onsubmit="return false">
       <label class="uc-sr" for="uc-q">Search datasets</label>
       <input id="uc-q" type="search" autocomplete="off" placeholder="Search across UOP projects and datasets" />
-      <label class="uc-sr" for="uc-qmode">Match</label>
-      <select id="uc-qmode"><option value="all">all words</option><option value="any">any word</option></select>
+
     </form>
 
     <div class="uc-layout" id="uc-app" hidden>
@@ -233,7 +230,7 @@
           <span style="flex:1"></span>
           <label class="uc-sr" for="uc-sort">Sort by</label>
           <select id="uc-sort">
-            <option value="match">Best match</option><option value="new">Newest first</option><option value="old">Oldest first</option>
+            <option value="title">Title A–Z</option><option value="old">Oldest first</option><option value="new">Newest first</option>
             <option value="length">Longest record</option><option value="fine">Finest sampling</option><option value="title">Title A–Z</option>
           </select>
         </div>
@@ -314,7 +311,7 @@
        State
        ===================================================================== */
     const fresh = () => ({ q: '', qm: 'all', projects: new Set(), vars: new Set(), mode: 'any', from: '', to: '',
-      s: '', n: '', w: '', e: '', dmin: '', dmax: '', sort: 'match', tab: 'projects', view: 'map' });
+      s: '', n: '', w: '', e: '', dmin: '', dmax: '', sort: 'title', tab: 'projects', view: 'map' });
     const state = fresh();
     let projects = [], datasets = [], varInfo = new Map(), meta = {}, years = [0, 0];
     let tAxis = { idx0: 0, n: 1 }, depthMax = 100, lastRes = null, varFilter = '';
@@ -331,7 +328,7 @@
       state.mode = p.get('mode') === 'all' ? 'all' : 'any';
       state.from = parseYm(p.get('from')) ? p.get('from') : ''; state.to = parseYm(p.get('to')) ? p.get('to') : '';
       ['s', 'n', 'w', 'e', 'dmin', 'dmax'].forEach(k => { state[k] = p.get(k) || ''; });
-      state.sort = ['match', 'new', 'old', 'length', 'fine', 'title'].includes(p.get('sort')) ? p.get('sort') : 'match';
+      state.sort = ['new', 'old', 'title'].includes(p.get('sort')) ? p.get('sort') : 'title';
       state.tab = p.get('tab') === 'datasets' ? 'datasets' : 'projects';
       state.view = ['map', 'time', 'vardepth', 'none'].includes(p.get('view')) ? p.get('view') : defaultView();
     }
@@ -1134,7 +1131,7 @@
        ===================================================================== */
     const toggle = (set, v) => (set.has(v) ? set.delete(v) : set.add(v));
     function keepFocus(fn) { const id = document.activeElement && document.activeElement.id; fn(); if (id) { const el = document.getElementById(id); if (el) el.focus({ preventScroll: true }); } }
-    function clearAll() { Object.assign(state, { ...fresh(), sort: state.sort, tab: state.tab, view: state.view }); $('#uc-q').value = ''; $('#uc-qmode').value = 'all'; }
+    function clearAll() { Object.assign(state, { ...fresh(), sort: state.sort, tab: state.tab, view: state.view }); $('#uc-q').value = ''; }
     function startBoxMode() {
       if (!map || state.view !== 'map') return;
       boxMode = true; map.dragging.disable(); map.getContainer().style.cursor = 'crosshair';
@@ -1147,7 +1144,6 @@
     function bind() {
       let t, rz;
       $('#uc-q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; update(); }, 120); });
-      $('#uc-qmode').addEventListener('change', e => { state.qm = e.target.value === 'any' ? 'any' : 'all'; update(); });
       $('#uc-vfilter').addEventListener('input', e => { varFilter = e.target.value; update(); });
       $('#uc-sort').addEventListener('change', e => { state.sort = e.target.value; update(); });
       $('#uc-mode').addEventListener('change', e => { state.mode = e.target.value; update(); });
@@ -1180,7 +1176,7 @@
         else if (d.project) { state.projects = new Set([d.project]); update(); }
         else if (d.var) { toggle(state.vars, d.var); update(); }
         else if (d.clearall !== undefined) { clearAll(); update(); }
-        else if (d.qmany !== undefined) { state.qm = 'any'; $('#uc-qmode').value = 'any'; update(); }
+        else if (d.qmany !== undefined) { state.qm = 'any'; update(); }
         else if (d.relax) { clearKind(state, d.relax); if (d.relax === 'q') $('#uc-q').value = ''; update(); }
         else if (d.replace) { const [from, to] = d.replace.split('|'); state.q = state.q.replace(new RegExp(from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), to); $('#uc-q').value = state.q; update(); }
         else if (d.clamp) { const p = document.getElementById(d.clamp); p.classList.toggle('uc-open'); el.textContent = p.classList.contains('uc-open') ? 'Show less' : 'Read more'; }
@@ -1207,7 +1203,7 @@
         return;
       }
       readUrl();
-      $('#uc-q').value = state.q; $('#uc-qmode').value = state.qm;
+      $('#uc-q').value = state.q;
       $('#uc-from').min = idxToYm(0); $('#uc-from').max = idxToYm(tAxis.n - 1); $('#uc-to').min = idxToYm(0); $('#uc-to').max = idxToYm(tAxis.n - 1);
       $('#uc-app').hidden = false;
       buildSliders(); bind(); update();
